@@ -369,9 +369,9 @@ export const PROJECTS_DATA: ProjectData[] = [
     tagline: "A full-circle view of the event, from first idea to final applause.",
     tagline_ar: "رؤية شاملة للفعالية، من الفكرة الأولى حتى التصفيق الأخير.",
     overview:
-      ".......................",
+      ".......................\n.......................\n.......................",
     overview_ar:
-      ".......................",
+      ".......................\n.......................\n.......................",
     highlights: [
       "Concept development and creative direction",
       "Stage, booth and venue design and production",
