@@ -2,6 +2,7 @@ import StickyNavbar from "@/components/StickyNavbar";
 import FooterSection from "@/components/sections/FooterSection";
 import ServicesTitle from "@/components/sections/ServicesTitle";
 import ServicesListSection from "@/components/sections/ServicesListSection";
+import WeddingsSection from "@/components/sections/WeddingsSection";
 
 export const metadata = {
   title: "Services — Business Umbrella | Event Management, Creative & More",
@@ -27,6 +28,7 @@ export default function ServicesPage() {
       <StickyNavbar />
       <ServicesTitle />
       <ServicesListSection />
+      <WeddingsSection />
       <FooterSection />
     </main>
   );

@@ -1,0 +1,99 @@
+/* Colours and type match WhySection */
+.section {
+  background: #0a0a0a;
+  padding: clamp(4rem, 8vw, 7rem) 1.5rem;
+  scroll-margin-top: 80px;
+}
+
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: #fff;
+  text-align: center;
+  text-transform: uppercase;
+  line-height: 1.1;
+  margin: 0 0 2rem;
+}
+
+.text {
+  max-width: 760px;
+  margin: 0 auto clamp(3rem, 5vw, 4.5rem);
+  color: #ccc;
+  font-size: 1.125rem;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.stage {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+.items {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 110px;
+  padding: 1.25rem;
+  background: #1f1f1f;
+  border: 1px solid #333;
+  border-radius: 14px;
+  color: #fff;
+  font-size: 1.125rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.collage {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.photo {
+  flex-basis: 0;
+  min-width: 0;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+@media (max-width: 768px) {
+  .items { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  /* the landscape photo takes its own row */
+  .photo:last-child { flex-basis: 100%; }
+}
+
+@media (max-width: 480px) {
+  .items { grid-template-columns: 1fr; }
+  .item { min-height: 80px; }
+}
+
+:global(html[dir="rtl"]) .title {
+  letter-spacing: normal;
+  text-transform: none;
+}
