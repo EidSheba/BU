@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import assert from "node:assert/strict";
 
-process.chdir(new URL("..", import.meta.url));
+process.chdir(`${import.meta.dirname}/..`);
 
 const files = readdirSync("src", { recursive: true })
   .filter((f) => /\.tsx?$/.test(f))
