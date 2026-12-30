@@ -31,8 +31,7 @@
 
 /* Featured (bigger) tiles, scattered for rhythm — same shape, just larger */
 .card[data-id="01"],
-.card[data-id="06"],
-.card[data-id="11"] {
+.card[data-id="06"] {
   grid-column: span 2;
   grid-row: span 2;
 }
@@ -43,6 +42,39 @@
   object-position: center;
   transition: transform 700ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
   will-change: transform;
+}
+
+/* The first photo is always there as the base; 2 and 3 fade in over it in turn
+   (4s each), so the dark card never shows through between photos. */
+.cardImg:nth-of-type(2) {
+  opacity: 0;
+  animation: cardFadeUnder 12s ease-in-out 4s infinite;
+}
+
+.cardImg:nth-of-type(3) {
+  opacity: 0;
+  animation: cardFadeTop 12s ease-in-out 8s infinite;
+}
+
+/* stays up until photo 3 covers it */
+@keyframes cardFadeUnder {
+  0% { opacity: 0; }
+  8.33%, 41.67% { opacity: 1; }
+  41.68%, 100% { opacity: 0; }
+}
+
+@keyframes cardFadeTop {
+  0% { opacity: 0; }
+  8.33%, 33.33% { opacity: 1; }
+  41.67%, 100% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cardImg:nth-of-type(n) { animation: none; }
+}
+
+.card:hover .cardImg {
+  animation-play-state: paused;
 }
 
 .card:hover .cardImg {
@@ -134,11 +166,45 @@
   opacity: 1;
 }
 
+/* Items: revealed with the description */
+.cardList {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.5;
+  list-style: disc;
+  padding-inline-start: 1rem;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition:
+    max-height 380ms cubic-bezier(0.25, 0.46, 0.45, 0.94),
+    margin-top 380ms ease,
+    opacity 380ms ease;
+}
+
+.card:hover .cardList {
+  max-height: 160px;
+  margin-top: 0.45rem;
+  opacity: 1;
+}
+
 /* ── Responsive ── */
 @media (max-width: 768px) {
   .grid {
     grid-template-columns: repeat(2, 1fr);
     grid-auto-rows: 220px;
+  }
+}
+
+/* 2 columns leave one empty cell; the last card fills it.
+   Cards are narrow here, so rows are taller to keep hover text inside. */
+@media (min-width: 481px) and (max-width: 768px) {
+  .grid {
+    grid-auto-rows: 270px;
+  }
+
+  .card:last-child {
+    grid-column: span 2;
   }
 }
 
@@ -149,9 +215,24 @@
     gap: 2px;
   }
   .card[data-id="01"],
-  .card[data-id="06"],
-  .card[data-id="11"] {
+  .card[data-id="06"] {
     grid-column: span 1;
     grid-row: span 1;
   }
+}
+
+/* Narrow cards with a mouse: title + items only, so hover text fits the fixed row */
+@media (hover: hover) and (min-width: 481px) and (max-width: 560px),
+  (hover: hover) and (min-width: 769px) and (max-width: 980px) {
+  .cardDesc { display: none; }
+}
+
+/* Touch: nothing to hover, so text is always shown and rows grow to fit it */
+@media (hover: none) {
+  .grid { grid-auto-rows: minmax(280px, auto); }
+  .card { display: flex; flex-direction: column; justify-content: flex-end; }
+  .cardContent { position: relative; }
+  .cardOverlay { background: linear-gradient(to top, rgba(0, 0, 0, 0.92), rgba(0, 0, 0, 0.7) 60%, rgba(0, 0, 0, 0.35)); }
+  .cardDesc, .card:hover .cardDesc { color: rgba(255, 255, 255, 0.8); max-height: none; margin-top: 0.55rem; opacity: 1; }
+  .cardList, .card:hover .cardList { max-height: none; margin-top: 0.45rem; opacity: 1; }
 }

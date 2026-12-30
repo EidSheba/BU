@@ -48,13 +48,18 @@ export default function ServicesListSection() {
             data-id={svc.id}
             className={styles.card}
           >
-            <Image
-              src={svc.heroImg}
-              alt={lang === "ar" ? svc.title_ar : svc.title}
-              fill
-              className={styles.cardImg}
-              sizes="(max-width: 768px) 100vw, 50vw"
-            />
+            {svc.images.map((src, i) => (
+              <Image
+                key={src}
+                src={src}
+                alt={i === 0 ? (lang === "ar" ? svc.title_ar : svc.title) : ""}
+                fill
+                className={styles.cardImg}
+                sizes={svc.id === "01" || svc.id === "06"
+                  ? "(max-width: 768px) 100vw, 66vw"
+                  : "(max-width: 480px) 100vw, (max-width: 768px) 50vw, 33vw"}
+              />
+            ))}
             <div className={styles.cardOverlay} />
             <div className={styles.cardAccent} />
             <div className={styles.cardContent}>
@@ -64,6 +69,11 @@ export default function ServicesListSection() {
               <p className={styles.cardDesc}>
                 {lang === "ar" ? svc.overview_ar : svc.overview}
               </p>
+              <ul className={styles.cardList}>
+                {(lang === "ar" ? svc.features_ar : svc.features).map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
             </div>
           </div>
         ))}

@@ -6,18 +6,18 @@ import ServicesListSection from "@/components/sections/ServicesListSection";
 export const metadata = {
   title: "Services — Business Umbrella | Event Management, Creative & More",
   description:
-    "Explore Business Umbrella's full range of services: event management, entertainment, conferences, team building, design studio, event production, and more across Saudi Arabia.",
+    "Explore Business Umbrella's services: event management, corporate events and promotion, experiences and occasions, experience and identity design, booth fabrication, on-site operations, documentation and promotional gifts.",
   openGraph: {
     title: "Services — Business Umbrella | Event Management & Creative",
     description:
-      "Full-service event management, entertainment, design, and brand activation across Saudi Arabia, UAE, and Egypt.",
+      "Event management, corporate events, weddings and occasions, design, fabrication, on-site operations, documentation and promotional gifts across Saudi Arabia, UAE, and Egypt.",
     url: "https://umbrella.sa/services",
   },
   twitter: {
     card: "summary_large_image",
     title: "Services — Business Umbrella | Event Management & Creative",
     description:
-      "Full-service event management, entertainment, design, and brand activation across Saudi Arabia, UAE, and Egypt.",
+      "Event management, corporate events, weddings and occasions, design, fabrication, on-site operations, documentation and promotional gifts across Saudi Arabia, UAE, and Egypt.",
   },
 };
 
