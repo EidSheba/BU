@@ -3,392 +3,279 @@ export interface ProjectData {
   slug: string;
   title: string;
   title_ar: string;
-  tagline: string;
-  tagline_ar: string;
   overview: string;
   overview_ar: string;
-  highlights: string[];
-  highlights_ar: string[];
   heroImg: string;
   gallery: string[];
   /** When set, the detail page auto-plays these videos instead of the image gallery. */
-  videos?: string[];}
+  videos?: string[];
+}
 
 export const PROJECTS_DATA: ProjectData[] = [
   {
     id: "01",
-    slug: "government-conferences-sponsorships",
-    title: "Government conferences and sponsorships Riyadh 2024",
-    title_ar: "مؤتمر الجهات الحكومية والرعاة المشاركين لموسم الرياض 2024",
-        tagline: "Where policy meets production.",
-    tagline_ar: "حيث تلتقي السياسة بالإنتاج.",
+    slug: "iec-360",
+    title: "IEC Tujjar Expo 2026",
+    title_ar: "معرض تجّار الدولي 2026",
     overview:
-      "The main stage is designed to host keynote speeches, performances, and major events, ensuring clear visibility for the audience and an elevated setting that enhances engagement.",
+      "Business Umbrella Company managed the organization and execution of the Traders International Exhibition, including booth design, stage setup, event management, operational services, and technical production.",
     overview_ar:
-      "يتم تصميم المسرح الرئيسي لاستضافة الخطابات الرئيسية والعروض والأحداث المهمة، مما يضمن رؤية واضحة للجمهور ويوفر بيئة تزيد من التفاعل.",
-    highlights: [
-      "Main stage design for presentations and keynote speeches",
-      "Main and side screens in various halls",
-      "Integrated audio and lighting system",
-      "Crowd management and organization",
-    ],
-    highlights_ar: [
-      "تصميم المسرح الرئيسي لتقديم العروض والخطابات الرئيسية",
-      "شاشات عرض رئيسية وجانبية في مختلف القاعات",
-      "نظام صوتيات وضوئيات متكامل",
-      "إدارة الحشود والتنظيم",
-    ],
-    heroImg: "/images/OIP (6).webp",
-    gallery: [],
+      "تولّت شركة مظلة الأعمال تنظيم وتنفيذ معرض تُجّار الدولي بما يشمل تصميم الأجنحة، وتجهيز المسارح، وإدارة الفعاليات والخدمات التشغيلية والإنتاج الفني",
+    heroImg: "/images/projects/iec-360.jpg",
+    gallery: ["/images/projects/iec-360-1.jpg", "/images/projects/iec-360-2.jpg", "/images/projects/iec-360-3.jpg"],
+    videos: ["/videos/B-web.mp4", "/videos/BU-2-web.mp4"],
   },
   {
     id: "02",
-    slug: "sata-liwan",
-    title: "SATA Liwan",
-    title_ar: "ليوان",
-        tagline: "A gathering place for the future of transport.",
-    tagline_ar: "ملتقى مستقبل النقل.",
+    slug: "riyadh-season-sponsors-ceremony",
+    title: "Riyadh Season Sponsors Ceremony – VIA Riyadh",
+    title_ar: "حفل رعاة موسم الرياض – فيا الرياض",
     overview:
-      "An external event called \"Translation Lounge\" was organized specifically for the Translation Association. During the event, guests were received at the airport and transportation to and from the venue was provided. The venue was equipped with a theater featuring high-quality lighting and sound systems. Hospitality corners and a dinner buffet were arranged, accompanied by live oud music. Finally, giveaways were distributed to the attendees.",
+      "Business Umbrella managed the full organization and execution of the fifth and sixth editions of the Riyadh Season Sponsors Ceremony in 2024 and 2025, attended by royal dignitaries and public and private sector leaders.",
     overview_ar:
-      "تم تنظيم فعالية خارجية بمسمى ليوان الترجمة والخاصة بجمعية الترجمة، تم خلالها استقبال الضيوف من المطار وتوفير المواصلات من وإلى الفعالية، وتم تجهيز الموقع بمسرح مجهز بالإضاءات والأنظمة الصوتية عالية الجودة، وتوفير ركن الضيافة وبوفيه العشاء على أنغام العزف الحي بالعود. ختاماً تم توزيع الهدايا على الحضور.",
-    highlights: [
-      "Welcoming guests with coffee, chocolates and premium dates",
-      "Providing event coverage through photography",
-      "Arranging for an oud player",
-      "Providing giveaways for all attendees",
-    ],
-    highlights_ar: [
-      "ترحيب بالضيوف بالقهوة والشكولاتة والتمور الفاخرة",
-      "توفير تغطية للفعالية من خلال التصوير",
-      "توفير عازف عود",
-      "توفير هدايا لكافة الحضور",
-    ],
-    heroImg: "/images/projects/sata-liwan.jpg",
-    gallery: ["/images/projects/sata-liwan-1.jpg", "/images/projects/sata-liwan-2.jpg"],
+      "تولّت مظلة الأعمال التنظيم والتنفيذ المتكامل لحفل رعاة موسم الرياض في نسختيه الخامسة والسادسة لعامي 2024 و2025، بحضور أصحاب السمو والمعالي وقيادات القطاعين الحكومي والخاص",
+    heroImg: "/images/projects/riyadh-season-sponsors-ceremony-1.jpg",
+    gallery: ["/images/projects/riyadh-season-sponsors-ceremony.jpg", "/images/projects/riyadh-season-sponsors-ceremony-2.jpg"],
   },
   {
     id: "03",
-    slug: "anime-key",
-    title: "Anime Key",
-    title_ar: "أنمي كي",
-        tagline: "A universe of fandom, brought to life.",
-    tagline_ar: "عالم من مجتمع المعجبين، أُحيي على أرض الواقع.",
+    slug: "princess-nourah-graduates-forum",
+    title: "Princess Nourah University Graduates Forum 2025",
+    title_ar: "ملتقى الخريجات بجامعة الأميرة نورة 2025",
     overview:
-      "Our team worked hard with the Anime Key team from conception to make this special event a success. We have developed a meticulous and streamlined schedule for each stage, from designing and implementing the project to organizing and successfully running the event.",
+      "Business Umbrella participated in Princess Nourah University’s Graduates Forum, showcasing its services and offering employment and training opportunities for graduates.",
     overview_ar:
-      "عمل فريقنا بجدية مع فريق أنمي كي منذ البداية للوصول إلى نجاح هذه الفعالية المميزة. وضعنا خططاً دقيقة وجدولاً زمنياً محكماً لكل مرحلة من مراحل المشروع، من تصميم وتنفيذ المشروع حتى تنظيم الفعالية وتشغيلها بنجاح.",
-    highlights: [
-      "Designing and implementation of the museum, the VIP hall, the theater, and the entrance",
-      "Execution of print, media, and woodwork manufacturing services",
-      "Operating and maintaining security, safety, and cleanliness",
-      "Managing entry and exit services for visitors",
-      "Valet parking to facilitate access to the event",
-    ],
-    highlights_ar: [
-      "تصميم وتنفيذ المتحف وصالة كبار الشخصيات والمسرح والمدخل",
-      "تنفيذ المطبوعات وخدمات تصنيع الأخشاب والأعلام",
-      "تشغيل الفعالية والمحافظة على الأمن والسلامة والنظافة",
-      "إدارة خدمات الدخول والخروج للزوار",
-      "خدمة صف السيارات لتسهيل الوصول إلى الفعالية",
-    ],
-    heroImg: "/images/projects/anime-key.jpg",
-    gallery: ["/images/projects/anime-key-1.jpg", "/images/projects/anime-key-2.jpg"],
+      "شاركت مظلة الأعمال في ملتقى الخريجات بجامعة الأميرة نورة، حيث استعرضت خدماتها وقدّمت مجموعة من الفرص الوظيفية والتدريبية المخصصة للخريجات",
+    heroImg: "/images/projects/princess-nourah-graduates-forum.jpg",
+    gallery: ["/images/projects/princess-nourah-graduates-forum-1.jpg"],
   },
   {
     id: "04",
-    slug: "riyadh-season",
-    title: "Riyadh Season",
-    title_ar: "موسم الرياض",
-        tagline: "Four thousand guests, one seamless journey.",
-    tagline_ar: "أكثر من أربعة آلاف ضيف، رحلة واحدة سلسة.",
+    slug: "iec-expo-2024",
+    title: "International E-Commerce Expo 2024",
+    title_ar: "المعرض الدولي للتجارة 2024",
     overview:
-      "Our company offered business and logistic support to the entirety of the Riyadh season guests which were over four thousand participants from all over the globe. To achieve memorable and seamless experiences for the kingdom’s guests, we had the following four departments working throughout the duration of the season.",
+      "The exhibition brought together government entities and leading e-commerce companies, providing an ideal platform to showcase services and expand business networks.",
     overview_ar:
-      "قدمت شركتنا الدعم التجاري واللوجستي لجميع ضيوف موسم الرياض الذين بلغ عددهم أكثر من أربعة آلاف مشارك من جميع أنحاء العالم. لتحقيق تجارب سلسة لا تُنسى لضيوف المملكة، عملت الأقسام الأربعة التالية على مدار الساعة طوال فترة الموسم.",
-    highlights: [
-      "A visa issuance department",
-      "A coordination department",
-      "An airport reception & assistance department",
-      "A transportation department",
-    ],
-    highlights_ar: [
-      "إدارة إصدار التأشيرات",
-      "قسم التنسيق والحجوزات",
-      "إدارة الاستقبال والمساعدة بالمطار",
-      "قسم النقل والمواصلات",
-    ],
-    heroImg: "/images/projects/riyadh-season.jpg",
-    gallery: ["/images/grid-event-4.jpg", "/images/grid-film-2.jpg", "/images/parallax-1.jpg"],
+      "شهد المعرض مشاركة فعالة من الجهات الحكومية والشركات الكبرى في قطاع التجارة الإلكترونية، وكان فرصة مثالية للعديد من الجهات لعرض خدماتها وتوسيع شبكاتها التجارية",
+    heroImg: "/images/projects/iec-expo-2024.jpg",
+    gallery: ["/images/projects/iec-expo-2024-1.jpg", "/images/projects/iec-expo-2024-2.jpg"],
   },
   {
     id: "05",
-    slug: "mada",
-    title: "MADA",
-    title_ar: "مدى",
-        tagline: "Putting a national brand on the map — live.",
-    tagline_ar: "وضع علامة وطنية على الخريطة — على أرض الواقع.",
+    slug: "iec-expo-2022",
+    title: "International E-Commerce Expo 2022",
+    title_ar: "المعرض الدولي للتجارة 2022",
     overview:
-      "This project saw us work closely with our clients to bring to life their vision for the booths that were set up in multiple locations throughout the duration of the Riyadh season. We were also in charge of furnishing the booths with requested items such as branding, furniture, screens and lighting. Along with production, we also provided the following:",
+      "A platform that brings together companies and entrepreneurs from diverse sectors that support e-commerce, offering opportunities for training and business networking.",
     overview_ar:
-      "جعلنا هذا المشروع نعمل عن كثب مع عملائنا لتحقيق رؤيتهم وأهدافهم للأكشاك التي أنشأناها في مواقع متعددة طوال فترة موسم الرياض. كما كنا مسؤولين عن تأثيث الأكشاك بالعناصر المطلوبة مثل العلامات التجارية والأثاث والشاشات والإضاءة. وإلى جانب الإنتاج، قدمنا أيضاً ما يلي:",
-    highlights: [
-      "Employees to work in the booths",
-      "Promotional gift items",
-      "Interactive games",
-    ],
-    highlights_ar: [
-      "موظفين للعمل في الأكشاك",
-      "هدايا ترويجية",
-      "ألعاب تفاعلية للزوار",
-    ],
-    heroImg: "/images/projects/mada.jpg",
-    gallery: ["/images/grid-media-2.jpg", "/images/grid-design-1.jpg", "/images/grid-creative-2.jpg"],
+      "منصة تجمع الشركات ورواد الأعمال، بمشاركة قطاعات متنوعة داعمة للتجارة الإلكترونية، وتوفر فرصًا للتدريب وبناء العلاقات التجارية",
+    heroImg: "/images/projects/iec-expo-2022.jpg",
+    gallery: ["/images/projects/iec-expo-2022-1.jpg", "/images/projects/iec-expo-2022-2.jpg"],
   },
   {
     id: "06",
-    slug: "italian-super-cup",
-    title: "Italian Super Cup",
-    title_ar: "كأس السوبر الإيطالي",
-        tagline: "Every delegation, welcomed from touchdown to final whistle.",
-    tagline_ar: "كل وفد مُستقبَل من لحظة الوصول حتى صافرة النهاية.",
-    overview:
-      "Our company offered comprehensive logistics services to AC Milan, Juventus and The Italian Football Federation. Where we handled their airport welcoming, transport and accommodation throughout their stay. We also served as the welcoming party to all international fans who traveled to attend the final match.",
-    overview_ar:
-      "قدمت شركتنا الخدمات اللوجستية الشاملة لجميع الوفود الخاصة بكل من نادي أي سي ميلان ونادي يوفنتوس والاتحاد الإيطالي لكرة القدم، حيث قدمنا خدمات الترحيب والمساعدة في المطار وخدمات النقل والمواصلات اليومية وخدمات السكن طوال فترة إقامتهم. كما قمنا بدور الطرف الترحيبي لجميع المشجعين الدوليين الذين قدموا لحضور المباراة النهائية.",
-    highlights: [
-      "Organizers",
-      "Airport Welcome",
-      "Transportation",
-      "Hotel Management",
-    ],
-    highlights_ar: [
-      "المنظمون",
-      "الترحيب والمساعدة في المطار",
-      "وسائل النقل والمواصلات",
-      "إدارة الفنادق",
-    ],
-    heroImg: "/images/projects/italian-super-cup.jpg",
-    gallery: ["/images/grid-perf-3.jpg", "/images/parallax-2.jpg", "/images/grid-film-4.jpg"],
-  },
-  {
-    id: "07",
-    slug: "camel-club",
-    title: "Camel Club",
-    title_ar: "نادي الإبل",
-        tagline: "Heritage, staged with modern precision.",
-    tagline_ar: "إرث يُقدَّم بدقة عصرية.",
-    overview:
-      "One of the events that took place under the umbrella of King Abdulaziz Camel Club Festival was the Camel Club. We provided a team to welcome the guests at the airport as well as arrange their transportation to their respective destinations.",
-    overview_ar:
-      "من الفعاليات التي أقيمت تحت مظلة مهرجان الملك عبد العزيز للإبل. قام فريقنا بالترحيب ومساعدة الضيوف في المطار وكذلك ترتيب تنقلاتهم إلى وجهاتهم الخاصة.",
-    highlights: [
-      "Airport Booth Setup",
-      "Welcome Team",
-      "Transportation",
-    ],
-    highlights_ar: [
-      "إعداد كشك في المطار",
-      "فريق الترحيب والمساعدة",
-      "وسائل النقل",
-    ],
-    heroImg: "/images/projects/camel-club.jpg",
-    gallery: ["/images/projects/camel-club-1.jpg", "/images/projects/camel-club-2.jpg"],
-  },
-  {
-    id: "08",
-    slug: "rice-bull-riding-co",
-    title: "Rice Bull Riding Co",
-    title_ar: "رايس لركوب الثيران",
-        tagline: "The first welcome sets the tone.",
-    tagline_ar: "الترحيب الأول يصنع الانطباع.",
-    overview:
-      "A part of King Abdulaziz Camel Festival, The Rice Bull riding event saw us welcoming its contestants upon arrival by positioning a team of young capable Saudi ushers at the arrival terminals to ensure a smooth and pleasant experience.",
-    overview_ar:
-      "كجزء من مهرجان الملك عبد العزيز للإبل، شهدنا في حدث ركوب الثيران رايس بول الترحيب بالمتنافسين عند وصولهم من خلال وضع فريق من الشباب السعوديين المتمكنين في صالات الوصول لضمان تجربة سلسة وممتعة.",
-    highlights: [
-      "Welcoming Team",
-      "Transportation",
-    ],
-    highlights_ar: [
-      "فريق الترحيب",
-      "وسائل النقل والمواصلات",
-    ],
-    heroImg: "/images/projects/rice-bull-riding-co.jpg",
-    gallery: ["/images/projects/rice-bull-riding-co-1.jpg", "/images/projects/rice-bull-riding-co-2.jpg"],
-  },
-  {
-    id: "09",
-    slug: "world-nomad-games",
-    title: "World Nomad Games",
-    title_ar: "ألعاب الرحّالة العالمية",
-        tagline: "Cultures from across the globe, on one field.",
-    tagline_ar: "ثقافات من شتى أنحاء العالم على ملعب واحد.",
-    overview:
-      "The largest event in the King Abdulaziz Festival, World Nomad Games saw an array of participants from 75 countries congregate to compete in ethnic sports. Our involvement in the project which ran for almost 25 days, can be categorized into the following:",
-    overview_ar:
-      "أكبر حدث في مهرجان الملك عبد العزيز للإبل، شهدت ألعاب الرحّالة العالمية مشاركين من 75 دولة تجمعوا للتنافس في الرياضات العرقية. وتمتد مشاركتنا في المشروع، الذي استمر قرابة 25 يوماً، عبر ما يلي:",
-    highlights: [
-      "Welcoming Team",
-      "Transportation Team",
-      "Hotel Management Team",
-      "Logistic coordination Team",
-    ],
-    highlights_ar: [
-      "فريق الترحيب في المطار",
-      "وسائل النقل والمواصلات",
-      "فريق إدارة الفندق",
-      "فريق التنسيق اللوجستي",
-    ],
-    heroImg: "/images/projects/world-nomad-games.jpg",
-    gallery: ["/images/projects/world-nomad-games-1.jpg", "/images/projects/world-nomad-games-2.jpg"],
-  },
-  {
-    id: "10",
-    slug: "suse-experts-days",
-    title: "SUSE Experts Days",
-    title_ar: "أيام خبراء SUSE",
-        tagline: "Deep tech conversations, delivered seamlessly.",
-    tagline_ar: "محادثات تقنية عميقة، تُقدَّم بسلاسة.",
-    overview:
-      "We were in charge of the SUSE Expert Days event from start to finish, from securing the venue to the last gift item being handed out. For a seamless experience, we insured that every aspect was up to standard and of the utmost quality. The following is a breakdown of the services we provided.",
-    overview_ar:
-      "كان الحدث على عاتقنا من البداية، من تأمين وتجهيز المكان إلى آخر هدية تم تسليمها، وذلك للحصول على تجربة ثرية وسلسة وبأعلى جودة ممكنة، كما هو موضح بالخدمات التالية.",
-    highlights: [
-      "Venue Securement",
-      "Design Adaptations",
-      "Branding",
-      "Registration",
-      "Gift Items",
-      "Post-Event reporting",
-    ],
-    highlights_ar: [
-      "تأمين المكان",
-      "التراخيص اللازمة",
-      "العمل على التصاميم",
-      "التسجيل",
-      "الترحيب",
-      "الهدايا الدعائية",
-      "تقارير ما بعد المؤتمر",
-    ],
-    heroImg: "/images/projects/suse-experts-days.jpg",
-    gallery: ["/images/projects/suse-experts-days-1.jpg", "/images/projects/suse-experts-days-2.jpg"],
-  },
-  {
-    id: "11",
-    slug: "sap",
-    title: "SAP",
-    title_ar: "SAP",
-        tagline: "Enterprise software, made unforgettable.",
-    tagline_ar: "برمجيات مؤسسية لا تُنسى.",
-    overview:
-      "The SAP Roadshow took place in more than one location, the first being in Riyadh. We provided comprehensive seminar management from beginning to end. The services we provided are as follows:",
-    overview_ar:
-      "تم تنظيم الندوة في أكثر من مدينة، وقمنا بإدارتها بشكل شامل من البداية إلى النهاية. وكانت الخدمات التي قدمناها على النحو التالي:",
-    highlights: [
-      "Venue Securement",
-      "Branding",
-      "Design Adaptations",
-      "Registration",
-      "Welcoming",
-      "Gift Items",
-      "Post-event Reporting",
-    ],
-    highlights_ar: [
-      "تأمين المكان",
-      "تعديلات التصاميم للطباعة",
-      "التراخيص اللازمة",
-      "التصاميم الدعائية",
-      "التسجيل",
-      "الترحيب",
-      "الهدايا الدعائية",
-      "تقارير ما بعد الندوة",
-    ],
-    heroImg: "/images/projects/sap.jpg",
-    gallery: ["/images/projects/sap-1.jpg", "/images/projects/sap-2.jpg"],
-  },
-  {
-    id: "12",
     slug: "chess-championship",
-    title: "Chess Championship",
-    title_ar: "بطولة الشطرنج",
-        tagline: "Where the world's sharpest minds met the board.",
-    tagline_ar: "حيث التقت أحدّ العقول بالرقعة.",
+    title: "King Salman World Chess Championships",
+    title_ar: "بطولة كأس الملك سلمان للشطرنج",
     overview:
-      "The Chess Championship saw our production team work on the setup and ambiance of the space. Along with the use of organizers to ensure a seamless flow throughout the course of the event, we provided the following services:",
+      "Our production team managed the venue setup and event operations, providing gifts, awards, printed materials, lighting, sound systems, and experienced event organizers to ensure a successful tournament.",
     overview_ar:
-      "شهدت بطولة الشطرنج عمل فريق الإنتاج لدينا في إعداد وتهيئة المكان، إلى جانب وجود منظمين متمرسين لضمان سير الفعالية على أكمل وجه. وقدمنا الخدمات التالية:",
-    highlights: [
-      "Gift Items",
-      "Trophies",
-      "Backdrop production",
-      "Lighting & Sound System",
-    ],
-    highlights_ar: [
-      "الهدايا",
-      "الجوائز",
-      "تصنيع المواد المطبوعة كالباك دروب والبنرات وغيرها",
-      "أنظمة الإضاءة والصوت",
-    ],
+      "تولّى فريق الإنتاج تجهيز الموقع وإدارته مع توفير الهدايا والجوائز والمطبوعات، إلى جانب أنظمة الإضاءة والصوت ومنظمين محترفين لضمان نجاح البطولة",
     heroImg: "/images/projects/chess-championship.jpg",
     gallery: ["/images/projects/chess-championship-1.jpg", "/images/projects/chess-championship-2.jpg"],
   },
   {
-    id: "13",
+    id: "07",
+    slug: "ksu-dentistry-ceremony",
+    title: "King Saud University College of Dentistry Ceremony & Research Exhibition",
+    title_ar: "حفل كلية طب الأسنان بجامعة الملك سعود والمعرض البحثي المصاحب",
+    overview:
+      "Business Umbrella managed the full organization and execution of the ceremony and accompanying scientific research exhibition, attended by university leaders, researchers, and students.",
+    overview_ar:
+      "تولّت مظلة الأعمال التنظيم والتنفيذ المتكامل للحفل وتجهيز المعرض المصاحب لعرض الأبحاث العلمية، بحضور قيادات الجامعة والباحثين والطلبة",
+    heroImg: "/images/projects/ksu-dentistry-ceremony.jpg",
+    gallery: ["/images/projects/ksu-dentistry-ceremony-1.jpg", "/images/projects/ksu-dentistry-ceremony-2.jpg"],
+  },
+  {
+    id: "08",
     slug: "hajj-hackathon",
     title: "Hajj Hackathon",
     title_ar: "هاكاثون الحج",
-        tagline: "Innovation in service of millions of pilgrims.",
-    tagline_ar: "الابتكار في خدمة ملايين الحجاج.",
     overview:
-      "A nine-day affair, where over 850 organizers welcomed three thousand participants, arranged their accommodations and managed the competition area. Our organizers were available around the clock to transport the participants from the hall to the hotel and back.",
+      "Over nine days, our team of 850 organizers managed participant reception, accommodation, hotel and venue coordination, 24-hour transportation, and Umrah arrangements.",
     overview_ar:
-      "مدة الحدث تسعة أيام، أدارها طاقمنا البالغ عددهم 850 شخصاً بمهمات مختلفة من استقبال المشاركين وتأمين أماكن إقامتهم. وقام المنظمون بإدارة المنطقة بتواجدهم على مدار الساعة.",
-    highlights: [
-      "Airport Welcoming",
-      "24 Hour Transportation",
-      "Hotel Management",
-      "Hall Coordination",
-      "Umrah Organization",
-    ],
-    highlights_ar: [
-      "الترحيب بالمطار",
-      "مواصلات 24 ساعة",
-      "إدارة الفندق",
-      "تنسيق القاعة",
-      "تنظيم عمرة",
-    ],
+      "على مدار تسعة أيام، تولّى فريقنا المكوّن من 850 منظمًا استقبال المشاركين وإدارة الإقامة والفندق والقاعة، مع توفير المواصلات على مدار الساعة وتنظيم رحلات العمرة",
     heroImg: "/images/projects/hajj-hackathon.jpg",
-    gallery: ["/images/projects/hajj-hackathon-1.jpg"],
+    gallery: ["/images/projects/hajj-hackathon-1.jpg", "/images/projects/hajj-hackathon-2.jpg"],
+  },
+  {
+    id: "09",
+    slug: "sap",
+    title: "SAP",
+    title_ar: "SAP",
+    overview:
+      "The seminar was organized and managed across multiple cities, with our services covering venue arrangements, permits, promotional designs and printing, registration, guest reception, promotional gifts, and post-event reporting.",
+    overview_ar:
+      "تم تنظيم وإدارة الندوة في عدة مدن بشكل متكامل، وشملت خدماتنا تأمين المواقع والتراخيص، وتجهيز التصاميم الدعائية والمطبوعات، وإدارة التسجيل والاستقبال، وتوفير الهدايا الدعائية، وإعداد تقارير ما بعد الندوة",
+    heroImg: "/images/projects/sap.jpg",
+    gallery: ["/images/projects/sap-1.jpg"],
+  },
+  {
+    id: "10",
+    slug: "suse-experts-days",
+    title: "SUSE Expert Days",
+    title_ar: "أيام الخبراء SUSE",
+    overview:
+      "We managed the conference from start to finish, including venue arrangements, design, permits, registration, guest reception, promotional gifts, and post-event reports.",
+    overview_ar:
+      "تولّينا تجهيز وإدارة المؤتمر بالكامل، بدءًا من تأمين الموقع والتصاميم والتراخيص، وصولاً إلى التسجيل والترحيب والهدايا الدعائية وتقارير ما بعد المؤتمر",
+    heroImg: "/images/projects/suse-experts-days.jpg",
+    gallery: ["/images/projects/suse-experts-days-1.jpg"],
+  },
+  {
+    id: "11",
+    slug: "anime-key",
+    title: "AnimeKey Expo",
+    title_ar: "أنمي كي إكسبو",
+    overview:
+      "We have executed and operated the AnimeKey Expo, developing detailed plans and timelines to ensure the successful execution and operation of this distinguished event.",
+    overview_ar:
+      "عمل فريقنا بجدية مع فريق أنمي كي منذ البداية للوصول إلى نجاح هذه الفعالية المميزة، ووضعنا خططًا دقيقة وجداول زمنية محكمة لكل مرحلة من مراحل المشروع، من التصميم والتنفيذ حتى تنظيم الفعالية وتشغيلها بنجاح",
+    heroImg: "/images/projects/anime-key.jpg",
+    gallery: ["/images/projects/anime-key-1.jpg", "/images/projects/anime-key-2.jpg"],
+  },
+  {
+    id: "12",
+    slug: "mada",
+    title: "Mada",
+    title_ar: "مدى",
+    overview:
+      "We delivered multiple pavilions across Riyadh Season, bringing our clients’ visions and goals to life. We handled their manufacturing and setup, including staffing, promotional gifts, and interactive games.",
+    overview_ar:
+      "نفّذنا أجنحة متعددة خلال موسم الرياض بما يحقق رؤية عملائنا وأهدافهم وتولّينا تصنيعها وتجهيزها، وتوفير الموظفين والهدايا الترويجية والألعاب التفاعلية",
+    heroImg: "/images/projects/mada.jpg",
+    gallery: ["/images/projects/mada-1.jpg"],
+  },
+  {
+    id: "13",
+    slug: "otr-elkalam",
+    title: "Otr Elkalam Competition",
+    title_ar: "مسابقة عطر الكلام",
+    overview:
+      "Business Umbrella contributed to organizing the international Quran recitation and call-to-prayer competition, providing integrated operational and logistical solutions.",
+    overview_ar:
+      "ساهمت مظلة الأعمال في تنظيم مسابقة عطر الكلام العالمية لتلاوة القرآن الكريم ورفع الأذان، من خلال تقديم الحلول التشغيلية واللوجستية المتكاملة للفعالية",
+    heroImg: "/images/projects/otr-elkalam.jpg",
+    gallery: ["/images/projects/otr-elkalam-1.jpg", "/images/projects/otr-elkalam-2.jpg"],
   },
   {
     id: "14",
-    slug: "iec-360",
-    title: "IEC 360 EXPO Tujjar",
-    title_ar: "تجار IEC 360 EXPO",
-    tagline: "A full-circle view of the event, from first idea to final applause.",
-    tagline_ar: "رؤية شاملة للفعالية، من الفكرة الأولى حتى التصفيق الأخير.",
+    slug: "world-nomad-games",
+    title: "World Nomad Games",
+    title_ar: "ألعاب وورلد نوماد",
     overview:
-      ".......................\n.......................\n.......................",
+      "It is one of the world’s largest events, bringing together participants from 75 countries to compete in traditional and folkloric sports. Our services included airport reception, transportation, hotel management, and logistical coordination.",
     overview_ar:
-      ".......................\n.......................\n.......................",
-    highlights: [
-      "Concept development and creative direction",
-      "Stage, booth and venue design and production",
-      "Integrated audio, lighting and screen systems",
-      "On-site operations and guest experience management",
-      "Photography and video coverage",
-    ],
-    highlights_ar: [
-      "تطوير الفكرة والإخراج الإبداعي",
-      "تصميم وتنفيذ المسرح والأكشاك والموقع",
-      "أنظمة صوتيات وإضاءة وشاشات متكاملة",
-      "التشغيل الميداني وإدارة تجربة الضيوف",
-      "التغطية بالتصوير الفوتوغرافي والفيديو",
-    ],
-    heroImg: "/images/IEC-360-card.png",
-    gallery: [],
-    videos: ["/videos/B-web.mp4", "/videos/BU-2-web.mp4"],
+      "يُعد من أكبر الأحداث العالمية، بمشاركة متنافسين من 75 دولة للتنافس في الرياضات التراثية والفلكلورية، وشملت خدماتنا استقبال المشاركين في المطار، وتوفير النقل وإدارة الفندق، والتنسيق اللوجستي",
+    heroImg: "/images/projects/world-nomad-games.jpg",
+    gallery: ["/images/projects/world-nomad-games-1.jpg"],
+  },
+  {
+    id: "15",
+    slug: "thiqah",
+    title: "THIQAH Company Event",
+    title_ar: "حفل شركة ثقة",
+    overview:
+      "Business Umbrella organized the agreement signing ceremony for Trust Business Development Company, coordinating event details, welcoming partners and participating representatives, and delivering a seamless and well-organized event experience.",
+    overview_ar:
+      "نظّمت شركة مظلة الأعمال حفل توقيع اتفاقيات شركة ثقة لتطوير الأعمال، مع تنسيق تفاصيل الحفل واستقبال الشركاء وممثلي الجهات المشاركة، وتوفير تجربة تنظيمية متكاملة تليق بالمناسبة",
+    heroImg: "/images/projects/thiqah.jpg",
+    gallery: ["/images/projects/thiqah-1.jpg", "/images/projects/thiqah-2.jpg"],
+  },
+  {
+    id: "16",
+    slug: "dental-society-kafd",
+    title: "Dental Society Ceremony – KAFD",
+    title_ar: "حفل جمعية طب الأسنان – كافد",
+    overview:
+      "Business Umbrella contributed to delivering the Dental Society ceremony at KAFD, bringing together dental professionals for a dinner accompanied by live oud music overlooking KAFD’s towers.",
+    overview_ar:
+      "شاركت مظلة الأعمال في تنفيذ حفل جمعية طب الأسنان بمركز الملك عبدالله المالي، الذي جمع متخصصي القطاع وتضمّن مأدبة عشاء على أنغام العود وسط إطلالة على أبراج كافد",
+    heroImg: "/images/projects/dental-society-kafd.jpg",
+    gallery: ["/images/projects/dental-society-kafd-1.jpg", "/images/projects/dental-society-kafd-2.jpg"],
+  },
+  {
+    id: "17",
+    slug: "rice-bull-riding-co",
+    title: "Professional Bull Riders",
+    title_ar: "محترفو ركوب الثيران",
+    overview:
+      "As part of the King Abdulaziz Camel Festival, we welcomed competitors participating in the Rice Bowl horse and bull riding event, deploying a skilled Saudi team at arrival halls to ensure a smooth and enjoyable experience.",
+    overview_ar:
+      "كجزء من مهرجان الملك عبدالعزيز للإبل شهدنا في حدث ركوب الخيل والثيران «رايس بول» الترحيب بالمتنافسين عند وصولهم، من خلال وضع فريق من الشباب السعوديين المتمكنين في صالات الوصول لضمان تجربة سلسة وممتعة",
+    heroImg: "/images/projects/rice-bull-riding-co.jpg",
+    gallery: ["/images/projects/rice-bull-riding-co-1.jpg", "/images/projects/rice-bull-riding-co-2.jpg"],
+  },
+  {
+    id: "18",
+    slug: "founding-day-brooke-house",
+    title: "Founding Day Celebration – Brooke House College Riyadh",
+    title_ar: "حفل يوم التأسيس – مدرسة بروك هاوس العالمية",
+    overview:
+      "Business Umbrella contributed to delivering the Founding Day Celebration at Brooke House International School in Riyadh, showcasing Saudi history and cultural heritage within a multicultural school environment.",
+    overview_ar:
+      "شاركت مظلة الأعمال في تنفيذ احتفال يوم التأسيس بمدرسة بروك هاوس العالمية بالرياض للتعريف بتاريخ المملكة وتراثها ضمن بيئة مدرسية متعددة الثقافات",
+    heroImg: "/images/projects/founding-day-brooke-house.jpg",
+    gallery: ["/images/projects/founding-day-brooke-house-1.jpg", "/images/projects/founding-day-brooke-house-2.jpg"],
+  },
+  {
+    id: "19",
+    slug: "italian-super-cup",
+    title: "Supercoppa Italiana",
+    title_ar: "كأس السوبر الإيطالي",
+    overview:
+      "We provided airport reception, transportation, accommodation, and welcoming services for international fans attending the Italian Super Cup final between AC Milan and Juventus.",
+    overview_ar:
+      "أُقيمت مباراة كأس السوبر الإيطالي بين ميلان ويوفنتوس بالتعاون مع الاتحاد الإيطالي لكرة القدم، حيث قدمنا خدمات استقبال وترحيب بالمطار والنقل والمواصلات، والسكن، واستقبال المشجعين الدوليين لحضور المباراة النهائية",
+    heroImg: "/images/projects/italian-super-cup.jpg",
+    gallery: ["/images/projects/italian-super-cup-1.jpg", "/images/projects/italian-super-cup-2.jpg"],
+  },
+  {
+    id: "20",
+    slug: "camel-club",
+    title: "Camel Club",
+    title_ar: "نادي الإبل",
+    overview:
+      "It was one of the events held under the King Abdulaziz Camel Festival, where our team welcomed guests at the airport, assisted them upon arrival, and arranged their transportation to their respective destinations.",
+    overview_ar:
+      "يُعد من الفعاليات التي أقيمت تحت مظلة مهرجان الملك عبدالعزيز للإبل، حيث قام فريقنا بالترحيب بالضيوف ومساعدتهم في المطار، بالإضافة إلى ترتيب تنقلاتهم إلى وجهاتهم الخاصة",
+    heroImg: "/images/projects/camel-club-2.jpg",
+    gallery: ["/images/projects/camel-club.jpg", "/images/projects/camel-club-1.jpg"],
+  },
+  {
+    id: "21",
+    slug: "sata-liwan",
+    title: "Liwan of Translation Ceremony",
+    title_ar: "حفل جمعية ليوان الترجمة",
+    overview:
+      "We organized the “Liwan Translation” event for the Translation Association, providing guest reception and transportation, stage setup, lighting, sound systems, hospitality, dinner with live oud music, and guest gifts.",
+    overview_ar:
+      "تم تنظيم فعالية «ليوان الترجمة» لجمعية الترجمة، شملت استقبال الضيوف ونقلهم، وتجهيز المسرح والأنظمة الصوتية والإضاءة وتوفير الضيافة والعشاء مع العزف الحي، واختُتمت بتوزيع الهدايا على الحضور",
+    heroImg: "/images/projects/sata-liwan.jpg",
+    gallery: ["/images/projects/sata-liwan-1.jpg", "/images/projects/sata-liwan-2.jpg"],
+  },
+  {
+    id: "22",
+    slug: "riyadh-season",
+    title: "Riyadh Season",
+    title_ar: "موسم الرياض",
+    overview:
+      "We provided commercial and logistical support to over 4,000 Riyadh Season guests from around the world, ensuring seamless and unforgettable experiences in Saudi Arabia.",
+    overview_ar:
+      "قدمت شركتنا الدعم التجاري واللوجستي لجميع ضيوف موسم الرياض، الذين بلغ عددهم أكثر من 4,000 مشارك من جميع أنحاء العالم، لتحقيق تجارب سلسة لا تُنسى لضيوف المملكة.",
+    heroImg: "/images/projects/riyadh-season.jpg",
+    gallery: ["/images/projects/riyadh-season-1.jpg", "/images/projects/riyadh-season-2.jpg"],
   },
 ];
 

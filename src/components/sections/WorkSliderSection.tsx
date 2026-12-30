@@ -7,7 +7,7 @@ import styles from "./WorkSliderSection.module.css";
 import { PROJECTS_DATA } from "@/data/projects";
 import { useLanguage } from "@/hooks/useLanguage";
 
-const SLIDES = PROJECTS_DATA;
+const SLIDES = PROJECTS_DATA.slice(0, 8);
 const N = SLIDES.length;
 
 export default function WorkSliderSection() {

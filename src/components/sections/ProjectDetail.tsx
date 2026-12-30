@@ -25,7 +25,8 @@ const ui = {
 export default function ProjectDetail({ project }: { project: ProjectData }) {
   const bodyRef     = useRef<HTMLDivElement>(null);
   const videos      = project.videos ?? [];
-  const slides      = videos.length ? videos : [project.heroImg, ...project.gallery];
+  // videos first (if any), then the photos
+  const slides      = [...videos, project.heroImg, ...project.gallery];
   const videoRefs   = useRef<(HTMLVideoElement | null)[]>([]);
   const [active, setActive]   = useState(0);
   const [paused, setPaused]   = useState(false);
@@ -36,10 +37,11 @@ export default function ProjectDetail({ project }: { project: ProjectData }) {
   const overview = lang === "ar" ? project.overview_ar : project.overview;
 
   useEffect(() => {
-    if (videos.length || paused || slides.length <= 1) return;
+    // a video slide advances itself when it ends
+    if (active < videos.length || paused || slides.length <= 1) return;
     const id = setInterval(() => setActive((i) => (i + 1) % slides.length), SLIDE_MS);
     return () => clearInterval(id);
-  }, [paused, slides.length, videos.length]);
+  }, [active, paused, slides.length, videos.length]);
 
   // Videos advance when the current one ends; only the active one plays.
   useEffect(() => {
@@ -95,7 +97,7 @@ export default function ProjectDetail({ project }: { project: ProjectData }) {
             >
               {slides.map((img, i) => (
                 <div key={i} className={`${styles.overviewSlide} ${i === active ? styles.overviewSlideActive : ""}`}>
-                  {videos.length ? (
+                  {i < videos.length ? (
                     <video
                       ref={(el) => { videoRefs.current[i] = el; }}
                       src={img}
@@ -105,7 +107,7 @@ export default function ProjectDetail({ project }: { project: ProjectData }) {
                       muted
                       playsInline
                       preload="auto"
-                      loop={videos.length === 1}
+                      loop={slides.length === 1}
                       onEnded={() => setActive((a) => (a + 1) % slides.length)}
                     />
                   ) : (
