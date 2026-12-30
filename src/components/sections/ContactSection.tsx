@@ -27,7 +27,8 @@ export default function ContactSection({ withHeading = false }: { withHeading?: 
 
   function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) {
     const { name, value } = e.target;
-    e.target.setCustomValidity("");
+    // the "too long" error sits on the message, but shortening any field fixes it
+    e.target.form?.querySelector("textarea")?.setCustomValidity("");
     setForm((f) => ({ ...f, [name]: value }));
   }
 

@@ -17,7 +17,7 @@ Visitors see who the company is, what it does, its work and how to reach it from
 About, Services and Contact pages stay, as do the menu links.
 
 ## Weddings
-- A 10th service card, full width, three rotating photos (`public/images/weddings`), a short version of the current text and three bullets.
+- A 10th service card, full width, two rotating landscape photos (`public/images/weddings`), a short version of the current text and three bullets.
 - "Weddings & Private Events" in Experiences & Occasions becomes "Private Events" (Arabic too).
 - The standalone Weddings section is removed. The rest of its text and the fourth photo leave the page.
 
@@ -40,4 +40,4 @@ About, Services and Contact pages stay, as do the menu links.
 Tablet and phone tile spans, and section headings and spacing on the home page.
 
 ## Contact form
-Today it shows "Message sent" but sends nothing. Submit now opens the visitor's email app with a message to hello@umbrella.sa containing the form fields (`mailto:`, URL-encoded). The on-page text says the email app was opened and they still need to press send; it no longer claims the message was sent. Applies to the Contact page too. Known limit: does nothing without a configured email app, so the address stays visible.
+Today it shows "Message sent" but sends nothing. Submit now opens the visitor's email app with a message to hello@umbrella.sa containing the form fields (`mailto:`, URL-encoded). The on-page text says the email app was opened and they still need to press send; it no longer claims the message was sent. Applies to the Contact page too. A link over 2000 characters is not opened; the form asks to shorten the message or email directly. Known limit: does nothing without a configured email app, so the address stays visible.
