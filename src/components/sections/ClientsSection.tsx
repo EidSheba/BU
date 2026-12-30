@@ -5,25 +5,54 @@ import styles from "./ClientsSection.module.css";
 import { useLanguage } from "@/hooks/useLanguage";
 
 const LOGOS = [
-  { src: "/images/clients/1.png", alt: "National Events Center" },
-  { src: "/images/clients/2.png", alt: "Riyadh Season 2022" },
-  { src: "/images/clients/3.png", alt: "Boulevard World" },
-  { src: "/images/clients/4.png", bright: true, alt: "Sela" },
-  { src: "/images/clients/5.png", bright: true, alt: "Mada" },
-  { src: "/images/clients/6.png", alt: "International E-Commerce Expo" },
-  { src: "/images/clients/7.png", bright: true, alt: "Thiqah" },
-  { src: "/images/clients/8.png", alt: "Riyadh Season" },
-  { src: "/images/clients/9.png", alt: "Mawsim" },
-  { src: "/images/clients/10.png", zoom: true, alt: "Camel Club" },
-  { src: "/images/clients/11.png", alt: "World Women Games" },
-  { src: "/images/clients/12.png", alt: "Rice Bull Riding Co." },
-  { src: "/images/clients/13.png", alt: "Supercoppa" },
-  { src: "/images/clients/14.png", zoom: true, alt: "Hajj Hackathon" },
-  { src: "/images/clients/15.png", zoom: true, alt: "Saudi Chess Championship" },
-  { src: "/images/clients/16.png", alt: "Arena" },
-  { src: "/images/clients/17.png", alt: "WWE" },
-  { src: "/images/clients/18.png", alt: "HQWS" },
-  { src: "/images/clients/19.png", alt: "Brooke House College Riyadh" },
+  { src: "/images/clients/faisal-aldayel.png", alt: "Faisal Aldayel" },
+  { src: "/images/clients/huawei.png", alt: "Huawei" },
+  { src: "/images/clients/hqws.png", alt: "HQWS" },
+  { src: "/images/clients/national-events-center.png", alt: "National Events Center" },
+  { src: "/images/clients/channels-by-stc.png", alt: "channels by stc" },
+  { src: "/images/clients/m5azn.png", alt: "M5AZN" },
+  { src: "/images/clients/ministry-of-commerce.png", alt: "Ministry of Commerce" },
+  { src: "/images/clients/ministry-of-investment.png", alt: "Ministry of Investment" },
+  { src: "/images/clients/general-entertainment-authority.png", alt: "General Entertainment Authority" },
+  { src: "/images/clients/salla.png", alt: "Salla" },
+  { src: "/images/clients/enjz.png", alt: "Enjz" },
+  { src: "/images/clients/naqel-express.png", alt: "Naqel Express" },
+  { src: "/images/clients/alinma.png", alt: "Alinma" },
+  { src: "/images/clients/moyasar.png", alt: "Moyasar" },
+  { src: "/images/clients/ministry-of-culture.png", alt: "Ministry of Culture" },
+  { src: "/images/clients/arena.png", alt: "Arena" },
+  { src: "/images/clients/saudi-business-center.png", alt: "Saudi Business Center" },
+  { src: "/images/clients/sap.png", alt: "SAP" },
+  { src: "/images/clients/thiqah.png", alt: "THIQAH" },
+  { src: "/images/clients/maroof.png", alt: "Maroof" },
+  { src: "/images/clients/saudi-broadcasting-authority.png", alt: "Saudi Broadcasting Authority" },
+  { src: "/images/clients/monshaat.png", alt: "Monsha'at" },
+  { src: "/images/clients/wwe.png", alt: "WWE" },
+  { src: "/images/clients/postage.png", alt: "Postage" },
+  { src: "/images/clients/riyadh-season.png", alt: "Riyadh Season" },
+  { src: "/images/clients/camel-club.png", alt: "Camel Club" },
+  { src: "/images/clients/mrsool.png", alt: "Mrsool" },
+  { src: "/images/clients/jt-express.png", alt: "J&T Express" },
+  { src: "/images/clients/saudi-arabia-chess-championship.png", alt: "Kingdom of Saudi Arabia Chess Championship" },
+  { src: "/images/clients/rice-bull-riding-co.png", alt: "Rice Bull Riding Co." },
+  { src: "/images/clients/animekey-expo.png", alt: "AnimeKey Expo" },
+  { src: "/images/clients/zid.png", alt: "Zid" },
+  { src: "/images/clients/aramex.png", alt: "Aramex" },
+  { src: "/images/clients/world-nomad-games.png", alt: "World Nomad Games" },
+  { src: "/images/clients/saudi-arabian-football-federation.png", alt: "Saudi Arabian Football Federation (SAFF)" },
+  { src: "/images/clients/mandobk.png", alt: "Mandobk" },
+  { src: "/images/clients/hajj-hackathon.png", alt: "Hajj Hackathon" },
+  { src: "/images/clients/suse.png", alt: "SUSE" },
+  { src: "/images/clients/maknoon.png", alt: "Maknoon" },
+  { src: "/images/clients/supercoppa.png", alt: "Supercoppa" },
+  { src: "/images/clients/dr-cafe.png", alt: "dr. Cafe" },
+  { src: "/images/clients/etikal.png", alt: "Etikal" },
+  { src: "/images/clients/brooke-house-college-riyadh.png", alt: "Brooke House College Riyadh" },
+  { src: "/images/clients/mada.png", alt: "mada" },
+  { src: "/images/clients/eye-of-riyadh.png", alt: "Eye of Riyadh" },
+  { src: "/images/clients/vega-international.png", alt: "Vega International" },
+  { src: "/images/clients/founders-lab.png", alt: "Founders Lab" },
+  { src: "/images/clients/global-city-dammam.png", alt: "Global City Dammam" },
 ];
 
 export default function ClientsSection() {
@@ -38,14 +67,17 @@ export default function ClientsSection() {
         {/* duplicate for seamless loop */}
         {[0, 1].map((copy) => (
           <ul key={copy} className={styles.list} aria-hidden={copy === 1}>
-            {LOGOS.map((logo, i) => (
-              <li key={i} className={styles.item}>
+            {LOGOS.map((logo) => (
+              <li key={logo.src} className={styles.item}>
                 <Image
                   src={logo.src}
                   alt={copy === 1 ? "" : logo.alt}
                   fill
                   sizes="180px"
-                  className={`${styles.logo} ${logo.bright ? styles.bright : ""} ${logo.zoom ? styles.zoom : ""}`}
+                  className={styles.logo}
+                  // lazy tiles stay blank while the marquee slides them into view
+                  loading="eager"
+                  fetchPriority="low"
                 />
               </li>
             ))}
