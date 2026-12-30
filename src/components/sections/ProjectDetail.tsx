@@ -30,6 +30,9 @@ export default function ProjectDetail({ project }: { project: ProjectData }) {
   const videoRefs   = useRef<(HTMLVideoElement | null)[]>([]);
   const [active, setActive]   = useState(0);
   const [paused, setPaused]   = useState(false);
+  // videos that failed or were blocked from playing; they advance on the timer, like photos
+  const [stuck, setStuck]     = useState<number[]>([]);
+  const waitsForVideo = active < videos.length && !stuck.includes(active);
   const lang = useLanguage();
   const c = ui[lang];
 
@@ -38,10 +41,10 @@ export default function ProjectDetail({ project }: { project: ProjectData }) {
 
   useEffect(() => {
     // a video slide advances itself when it ends
-    if (active < videos.length || paused || slides.length <= 1) return;
+    if (waitsForVideo || paused || slides.length <= 1) return;
     const id = setInterval(() => setActive((i) => (i + 1) % slides.length), SLIDE_MS);
     return () => clearInterval(id);
-  }, [active, paused, slides.length, videos.length]);
+  }, [active, paused, slides.length, waitsForVideo]);
 
   // Videos advance when the current one ends; only the active one plays.
   useEffect(() => {
@@ -49,7 +52,10 @@ export default function ProjectDetail({ project }: { project: ProjectData }) {
       if (!v) return;
       if (i === active) {
         v.currentTime = 0;
-        v.play().catch(() => {});
+        v.play().catch((e) => {
+          // AbortError only means the slide changed before playback began
+          if (e.name !== "AbortError") setStuck((s) => [...s, i]);
+        });
       } else {
         v.pause();
       }
@@ -109,6 +115,8 @@ export default function ProjectDetail({ project }: { project: ProjectData }) {
                       preload="auto"
                       loop={slides.length === 1}
                       onEnded={() => setActive((a) => (a + 1) % slides.length)}
+                      onPlaying={() => setStuck((s) => s.filter((x) => x !== i))}
+                      onError={() => setStuck((s) => [...s, i])}
                     />
                   ) : (
                     <Image
