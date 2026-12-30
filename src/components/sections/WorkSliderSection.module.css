@@ -2,6 +2,24 @@
   background: #000;
 }
 
+/* Matches the WhySection title */
+.heading {
+  margin: 0;
+  padding: clamp(4rem, 8vw, 7rem) 1.5rem 0;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: #fff;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+:global(html[dir="rtl"]) .heading {
+  letter-spacing: normal;
+  text-transform: none;
+}
+
 /* ── Outer scroll container — height set inline per slide count ── */
 .outer {
   position: relative;
@@ -35,7 +53,7 @@
 /* ── The visible image block — smaller, offset right ── */
 .imgWrap {
   position: absolute;
-  left: 33%;
+  left: 15%;
   right: 2%;
   top: 10%;
   bottom: 10%;
@@ -67,11 +85,11 @@
   z-index: 1;
 }
 
-/* ── Text straddles the image left edge (imgWrap starts at 33%).
+/* ── Text straddles the image left edge (imgWrap starts at 15%).
    Positioned on .card so overflow:hidden on imgWrap doesn't clip it. ── */
 .text {
   position: absolute;
-  left: calc(33% - 7rem);
+  left: max(1.5rem, calc(15% - 7rem));
   top: 50%;
   transform: translateY(-50%);
   z-index: 2;

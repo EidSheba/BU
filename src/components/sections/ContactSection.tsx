@@ -3,6 +3,7 @@
 import { useState } from "react";
 import styles from "./ContactSection.module.css";
 import { useLanguage } from "@/hooks/useLanguage";
+import { buildMailto } from "@/lib/mailto";
 
 type FormState = {
   name: string;
@@ -12,7 +13,7 @@ type FormState = {
   message: string;
 };
 
-export default function ContactSection() {
+export default function ContactSection({ withHeading = false }: { withHeading?: boolean }) {
   const lang = useLanguage();
   const isAr = lang === "ar";
 
@@ -26,13 +27,23 @@ export default function ContactSection() {
 
   function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) {
     const { name, value } = e.target;
+    e.target.setCustomValidity("");
     setForm((f) => ({ ...f, [name]: value }));
   }
 
   function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    // fields are kept: if no email app opens, the message is not lost
+    const url = buildMailto(form);
+    // some Windows mail apps cut off or ignore links over ~2000 characters (one Arabic letter is 6)
+    if (url.length > 2000) {
+      const message = e.currentTarget.elements.namedItem("message") as HTMLTextAreaElement;
+      message.setCustomValidity(t.tooLong);
+      message.reportValidity();
+      return;
+    }
+    window.location.assign(url);
     setSubmitted(true);
-    setForm(INITIAL_FORM);
   }
 
   const t = {
@@ -52,16 +63,21 @@ export default function ContactSection() {
     messageLabel: isAr ? "رسالتك"  : "Message",
     messagePlaceholder: isAr ? "أخبرنا عن مشروعك..." : "Tell us about your project...",
     submitBtn: isAr ? "إرسال الرسالة" : "Send Message",
-    successTitle: isAr ? "تم الإرسال" : "Message sent",
+    successTitle: isAr ? "أكمل الإرسال من تطبيق البريد" : "Finish in your email app",
     successText:  isAr
-      ? "شكراً للتواصل معنا — سيرد أحد أعضاء فريقنا قريباً."
-      : "Thanks for reaching out — a member of our team will be in touch shortly.",
-    successReset: isAr ? "إرسال رسالة أخرى" : "Send another message",
+      ? "فتحنا لك مسودة إلى hello@umbrella.sa. اضغط إرسال لتصلنا رسالتك. إذا لم يُفتح شيء، راسلنا على هذا العنوان."
+      : "We opened a draft to hello@umbrella.sa. Press send there to reach us. If nothing opened, email us at that address.",
+    tooLong: isAr
+      ? "الرسالة طويلة جداً. اختصرها أو راسلنا على hello@umbrella.sa"
+      : "Your message is too long. Shorten it or email us at hello@umbrella.sa",
+    heading: isAr ? "تواصل معنا" : "Contact Us",
+    successReset: isAr ? "العودة إلى النموذج" : "Back to the form",
   };
 
   return (
     <section className={styles.section}>
       <div className={styles.container}>
+        {withHeading && <h2 className={styles.heading}>{t.heading}</h2>}
 
         {/* ── Left: info ── */}
         <div className={styles.info}>

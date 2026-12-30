@@ -67,16 +67,16 @@ export const SERVICES_DATA: ServiceData[] = [
     title: "Experiences & Occasions",
     title_ar: "التجارب والمناسبات",
     overview:
-      "Weddings, private events, entertainment, and cultural and seasonal celebrations.",
+      "Private events, entertainment, and cultural and seasonal celebrations.",
     overview_ar:
-      "حفلات الزفاف والمناسبات الخاصة والعروض الترفيهية والفعاليات الثقافية والموسمية.",
+      "المناسبات الخاصة والعروض الترفيهية والفعاليات الثقافية والموسمية.",
     features: [
-      "Weddings & Private Events",
+      "Private Events",
       "Entertainment & Performances",
       "Cultural, Heritage & Seasonal Events",
     ],
     features_ar: [
-      "حفلات الزفاف والمناسبات الخاصة",
+      "المناسبات الخاصة",
       "الترفيه والعروض الفنية",
       "الفعاليات الثقافية والتراثية والموسمية",
     ],
@@ -234,6 +234,30 @@ export const SERVICES_DATA: ServiceData[] = [
       "/images/services/promotional-gifts-1.jpg",
       "/images/services/promotional-gifts-2.jpg",
       "/images/services/promotional-gifts-3.jpg",
+    ],
+  },
+  {
+    id: "10",
+    slug: "weddings",
+    title: "Weddings",
+    title_ar: "حفلات الزفاف",
+    overview:
+      "We plan, design and deliver weddings that reflect each couple’s style and suit the venue and guest count.",
+    overview_ar:
+      "نخطّط لحفلات الزفاف ونصمّمها وننفّذها بما يعكس ذوق العروسين، ويراعي طبيعة المكان وعدد الضيوف.",
+    features: [
+      "Planning & Vendor Management",
+      "Design of Visual Identity & Decorations",
+      "Photography & On-Site Coordination",
+    ],
+    features_ar: [
+      "التخطيط وإدارة الموردين",
+      "تصميم الهوية والديكور",
+      "التصوير والإشراف يوم الحفل",
+    ],
+    images: [
+      "/images/weddings/stage.jpg",
+      "/images/weddings/3.jpg",
     ],
   },
 ];

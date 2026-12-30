@@ -7,7 +7,7 @@ export interface ProjectData {
   overview_ar: string;
   heroImg: string;
   gallery: string[];
-  /** When set, the detail page auto-plays these videos instead of the image gallery. */
+  /** When set, the detail page shows these videos, auto-playing, above the image gallery. */
   videos?: string[];
 }
 
@@ -51,30 +51,6 @@ export const PROJECTS_DATA: ProjectData[] = [
   },
   {
     id: "04",
-    slug: "iec-expo-2024",
-    title: "International E-Commerce Expo 2024",
-    title_ar: "المعرض الدولي للتجارة 2024",
-    overview:
-      "The exhibition brought together government entities and leading e-commerce companies, providing an ideal platform to showcase services and expand business networks.",
-    overview_ar:
-      "شهد المعرض مشاركة فعالة من الجهات الحكومية والشركات الكبرى في قطاع التجارة الإلكترونية، وكان فرصة مثالية للعديد من الجهات لعرض خدماتها وتوسيع شبكاتها التجارية",
-    heroImg: "/images/projects/iec-expo-2024.jpg",
-    gallery: ["/images/projects/iec-expo-2024-1.jpg", "/images/projects/iec-expo-2024-2.jpg"],
-  },
-  {
-    id: "05",
-    slug: "iec-expo-2022",
-    title: "International E-Commerce Expo 2022",
-    title_ar: "المعرض الدولي للتجارة 2022",
-    overview:
-      "A platform that brings together companies and entrepreneurs from diverse sectors that support e-commerce, offering opportunities for training and business networking.",
-    overview_ar:
-      "منصة تجمع الشركات ورواد الأعمال، بمشاركة قطاعات متنوعة داعمة للتجارة الإلكترونية، وتوفر فرصًا للتدريب وبناء العلاقات التجارية",
-    heroImg: "/images/projects/iec-expo-2022.jpg",
-    gallery: ["/images/projects/iec-expo-2022-1.jpg", "/images/projects/iec-expo-2022-2.jpg"],
-  },
-  {
-    id: "06",
     slug: "chess-championship",
     title: "King Salman World Chess Championships",
     title_ar: "بطولة كأس الملك سلمان للشطرنج",
@@ -86,7 +62,7 @@ export const PROJECTS_DATA: ProjectData[] = [
     gallery: ["/images/projects/chess-championship-1.jpg", "/images/projects/chess-championship-2.jpg"],
   },
   {
-    id: "07",
+    id: "05",
     slug: "ksu-dentistry-ceremony",
     title: "King Saud University College of Dentistry Ceremony & Research Exhibition",
     title_ar: "حفل كلية طب الأسنان بجامعة الملك سعود والمعرض البحثي المصاحب",
@@ -98,7 +74,7 @@ export const PROJECTS_DATA: ProjectData[] = [
     gallery: ["/images/projects/ksu-dentistry-ceremony-1.jpg", "/images/projects/ksu-dentistry-ceremony-2.jpg"],
   },
   {
-    id: "08",
+    id: "06",
     slug: "hajj-hackathon",
     title: "Hajj Hackathon",
     title_ar: "هاكاثون الحج",
@@ -110,7 +86,7 @@ export const PROJECTS_DATA: ProjectData[] = [
     gallery: ["/images/projects/hajj-hackathon-1.jpg", "/images/projects/hajj-hackathon-2.jpg"],
   },
   {
-    id: "09",
+    id: "07",
     slug: "sap",
     title: "SAP",
     title_ar: "SAP",
@@ -122,7 +98,19 @@ export const PROJECTS_DATA: ProjectData[] = [
     gallery: ["/images/projects/sap-1.jpg"],
   },
   {
-    id: "10",
+    id: "08",
+    slug: "iec-expo-2024",
+    title: "International E-Commerce Expo 2024",
+    title_ar: "المعرض الدولي للتجارة 2024",
+    overview:
+      "The exhibition brought together government entities and leading e-commerce companies, providing an ideal platform to showcase services and expand business networks.",
+    overview_ar:
+      "شهد المعرض مشاركة فعالة من الجهات الحكومية والشركات الكبرى في قطاع التجارة الإلكترونية، وكان فرصة مثالية للعديد من الجهات لعرض خدماتها وتوسيع شبكاتها التجارية",
+    heroImg: "/images/projects/iec-expo-2024.jpg",
+    gallery: ["/images/projects/iec-expo-2024-1.jpg", "/images/projects/iec-expo-2024-2.jpg"],
+  },
+  {
+    id: "09",
     slug: "suse-experts-days",
     title: "SUSE Expert Days",
     title_ar: "أيام الخبراء SUSE",
@@ -134,7 +122,7 @@ export const PROJECTS_DATA: ProjectData[] = [
     gallery: ["/images/projects/suse-experts-days-1.jpg"],
   },
   {
-    id: "11",
+    id: "10",
     slug: "anime-key",
     title: "AnimeKey Expo",
     title_ar: "أنمي كي إكسبو",
@@ -146,7 +134,7 @@ export const PROJECTS_DATA: ProjectData[] = [
     gallery: ["/images/projects/anime-key-1.jpg", "/images/projects/anime-key-2.jpg"],
   },
   {
-    id: "12",
+    id: "11",
     slug: "mada",
     title: "Mada",
     title_ar: "مدى",
@@ -158,7 +146,7 @@ export const PROJECTS_DATA: ProjectData[] = [
     gallery: ["/images/projects/mada-1.jpg"],
   },
   {
-    id: "13",
+    id: "12",
     slug: "otr-elkalam",
     title: "Otr Elkalam Competition",
     title_ar: "مسابقة عطر الكلام",
@@ -170,7 +158,7 @@ export const PROJECTS_DATA: ProjectData[] = [
     gallery: ["/images/projects/otr-elkalam-1.jpg", "/images/projects/otr-elkalam-2.jpg"],
   },
   {
-    id: "14",
+    id: "13",
     slug: "world-nomad-games",
     title: "World Nomad Games",
     title_ar: "ألعاب وورلد نوماد",
@@ -182,7 +170,7 @@ export const PROJECTS_DATA: ProjectData[] = [
     gallery: ["/images/projects/world-nomad-games-1.jpg"],
   },
   {
-    id: "15",
+    id: "14",
     slug: "thiqah",
     title: "THIQAH Company Event",
     title_ar: "حفل شركة ثقة",
@@ -192,6 +180,18 @@ export const PROJECTS_DATA: ProjectData[] = [
       "نظّمت شركة مظلة الأعمال حفل توقيع اتفاقيات شركة ثقة لتطوير الأعمال، مع تنسيق تفاصيل الحفل واستقبال الشركاء وممثلي الجهات المشاركة، وتوفير تجربة تنظيمية متكاملة تليق بالمناسبة",
     heroImg: "/images/projects/thiqah.jpg",
     gallery: ["/images/projects/thiqah-1.jpg", "/images/projects/thiqah-2.jpg"],
+  },
+  {
+    id: "15",
+    slug: "iec-expo-2022",
+    title: "International E-Commerce Expo 2022",
+    title_ar: "المعرض الدولي للتجارة 2022",
+    overview:
+      "A platform that brings together companies and entrepreneurs from diverse sectors that support e-commerce, offering opportunities for training and business networking.",
+    overview_ar:
+      "منصة تجمع الشركات ورواد الأعمال، بمشاركة قطاعات متنوعة داعمة للتجارة الإلكترونية، وتوفر فرصًا للتدريب وبناء العلاقات التجارية",
+    heroImg: "/images/projects/iec-expo-2022.jpg",
+    gallery: ["/images/projects/iec-expo-2022-1.jpg", "/images/projects/iec-expo-2022-2.jpg"],
   },
   {
     id: "16",

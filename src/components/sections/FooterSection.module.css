@@ -36,12 +36,27 @@
 
 .marqueeItem span {
   color: #4ade80;
-  margin-right: 3rem;
+  margin-inline-end: 3rem;
 }
 
 @keyframes marquee {
   from { transform: translateX(0); }
   to   { transform: translateX(-50%); }
+}
+
+/* Arabic reads and scrolls the other way */
+:global(html[dir="rtl"]) .marqueeWrap {
+  direction: rtl;
+}
+
+:global(html[dir="rtl"]) .marqueeTrack {
+  direction: rtl;
+  animation-name: marqueeRtl;
+}
+
+@keyframes marqueeRtl {
+  from { transform: translateX(0); }
+  to   { transform: translateX(50%); }
 }
 
 /* ── Info grid ─────────────────────────────────────── */

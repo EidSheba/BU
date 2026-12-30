@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import styles from "./StackSection.module.css";
 import { useLanguage } from "@/hooks/useLanguage";
 
@@ -20,7 +19,6 @@ const t = {
     rightBody: [
       "نقدم في مظلة الأعمال حلولًا متكاملة لتخطيط وتنفيذ المعارض والفعاليات، تجمع بين الإبداع في التصميم والكفاءة في التشغيل، لنحوّل أفكار عملائنا إلى تجارب استثنائية تحقق أهدافهم وتترك أثرًا مستدامًا.",
     ],
-    btn: "اعرف أكثر عنّا",
   },
   en: {
     eyebrow: "ABOUT BUSINESS UMBRELLA",
@@ -37,7 +35,6 @@ const t = {
     rightBody: [
       "At Business Umbrella, we provide integrated solutions for planning and implementing exhibitions and events, combining creativity in design and efficiency in operations to transform our clients' ideas into exceptional experiences that achieve their goals and leave a lasting impact.",
     ],
-    btn: "Learn More About Us",
   },
 };
 
@@ -78,15 +75,6 @@ export default function StackSection() {
             </div>
           </div>
 
-          <div className={styles.footer}>
-            <Link href="/about" className={styles.btn}>
-              <span>{c.btn}</span>
-              <svg className={styles.btnArrow} width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                <line x1="5" y1="12" x2="19" y2="12" />
-                <polyline points="12 5 19 12 12 19" />
-              </svg>
-            </Link>
-          </div>
         </div>
       </div>
     </div>

@@ -55,7 +55,9 @@ export default function ServicesListSection() {
                 alt={i === 0 ? (lang === "ar" ? svc.title_ar : svc.title) : ""}
                 fill
                 className={styles.cardImg}
-                sizes={svc.id === "01" || svc.id === "06"
+                sizes={svc.id === "10"
+                  ? "100vw"
+                  : svc.id === "01" || svc.id === "06"
                   ? "(max-width: 768px) 100vw, 66vw"
                   : "(max-width: 480px) 100vw, (max-width: 768px) 50vw, 33vw"}
               />

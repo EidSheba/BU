@@ -1,0 +1,17 @@
+/* Layout and card styles come from ServicesListSection.module.css */
+
+/* separates this grid from the slider above and the clients below */
+.grid {
+  padding-block: 3px;
+}
+
+.wide {
+  grid-column: span 2;
+}
+
+/* 2 columns: 14 tiles already fill them */
+@media (max-width: 768px) {
+  .wide {
+    grid-column: span 1;
+  }
+}

@@ -3,6 +3,13 @@ import HeroSection from "@/components/sections/HeroSection";
 import ScrollRevealText from "@/components/sections/ScrollRevealText";
 import StackSection from "@/components/sections/StackSection";
 import WorkSliderSection from "@/components/sections/WorkSliderSection";
+import AboutIntroSection from "@/components/sections/AboutIntroSection";
+import WhySection from "@/components/sections/WhySection";
+import ServicesTitle from "@/components/sections/ServicesTitle";
+import ServicesListSection from "@/components/sections/ServicesListSection";
+import ProjectsBento from "@/components/sections/ProjectsBento";
+import ClientsSection from "@/components/sections/ClientsSection";
+import ContactSection from "@/components/sections/ContactSection";
 import FooterSection from "@/components/sections/FooterSection";
 import StickyNavbar from "@/components/StickyNavbar";
 
@@ -33,8 +40,15 @@ export default function Home() {
         group2={["one umbrella", "endless ideas"]}
         group2_ar={["مظلة واحدة", "أفكار بلا حدود"]}
       />
+      <AboutIntroSection />
       <StackSection />
+      <WhySection />
+      <ServicesTitle as="h2" />
+      <ServicesListSection />
       <WorkSliderSection />
+      <ProjectsBento />
+      <ClientsSection />
+      <ContactSection withHeading />
       <FooterSection />
     </main>
   );

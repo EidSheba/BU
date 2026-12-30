@@ -67,8 +67,18 @@ export default function WorkSliderSection() {
     return () => triggers.forEach((t) => t.kill());
   }, []);
 
+  // sections above change height with the language, which moves the pin point
+  useEffect(() => {
+    const frame = requestAnimationFrame(async () => {
+      const { ScrollTrigger } = await import("gsap/ScrollTrigger");
+      ScrollTrigger.refresh();
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [lang]);
+
   return (
     <section className={styles.wrap}>
+      <h2 className={styles.heading}>{lang === "ar" ? "مشاريعنا" : "Our Projects"}</h2>
       <div
         ref={outerRef}
         className={styles.outer}
@@ -85,7 +95,7 @@ export default function WorkSliderSection() {
                       src={proj.heroImg}
                       alt={lang === "ar" ? proj.title_ar : proj.title}
                       fill
-                      sizes="65vw"
+                      sizes="(max-width: 768px) 100vw, 83vw"
                       className={styles.img}
                       loading="eager"
                     />

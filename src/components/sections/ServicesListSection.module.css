@@ -36,6 +36,12 @@
   grid-row: span 2;
 }
 
+/* Weddings closes the grid as a full-width banner */
+.card[data-id="10"] {
+  grid-column: 1 / -1;
+  grid-row: span 2;
+}
+
 /* Image */
 .cardImg {
   object-fit: cover;
@@ -67,6 +73,19 @@
   0% { opacity: 0; }
   8.33%, 33.33% { opacity: 1; }
   41.67%, 100% { opacity: 0; }
+}
+
+/* A card with only two photos fades the second in and out over the first */
+@media (prefers-reduced-motion: no-preference) {
+  .cardImg:nth-of-type(2):last-of-type {
+    animation: cardFadePair 8s ease-in-out 4s infinite;
+  }
+}
+
+@keyframes cardFadePair {
+  0% { opacity: 0; }
+  12.5%, 50% { opacity: 1; }
+  62.5%, 100% { opacity: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -196,14 +215,14 @@
   }
 }
 
-/* 2 columns leave one empty cell; the last card fills it.
-   Cards are narrow here, so rows are taller to keep hover text inside. */
+/* Cards are narrow here, so rows are taller to keep hover text inside. */
 @media (min-width: 481px) and (max-width: 768px) {
   .grid {
     grid-auto-rows: 270px;
   }
 
-  .card:last-child {
+  /* 09 would otherwise sit beside an empty cell */
+  .card[data-id="09"] {
     grid-column: span 2;
   }
 }
@@ -215,7 +234,8 @@
     gap: 2px;
   }
   .card[data-id="01"],
-  .card[data-id="06"] {
+  .card[data-id="06"],
+  .card[data-id="10"] {
     grid-column: span 1;
     grid-row: span 1;
   }
