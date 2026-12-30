@@ -5,10 +5,10 @@ import styles from "./AboutIntroSection.module.css";
 import { useLanguage } from "@/hooks/useLanguage";
 
 const TEXT_EN =
-  "At Business Umbrella, we are a specialized company in planning and executing exhibitions, conferences, and events of all types. We deliver integrated solutions that covers every stage from concept to execution. We don’t just organize events; we create exceptional experiences. By combining strategic planning with strong operational capabilities, supported by our in-house resources, we ensure the highest standards of quality, speed, and precision in every detail.";
+  "At Business Umbrella, we bring together creativity, planning, and execution to deliver integrated experiences across conferences, exhibitions, and events. From the initial concept to the finest detail, we collaborate with our partners to transform ideas into impactful experiences and memorable moments.";
 
 const TEXT_AR =
-  "نحن في مظلة الأعمال شركة متخصصة بإحترافية في تخطيط وتنفيذ المعارض، المؤتمرات، والفعاليات بمختلف أنواعها، حيث نقدم حلولاً متكاملة تبدأ من الفكرة وحتى التنفيذ. لا ننظم فعاليات فحسب، بل نصنع تجارب استثنائية. نجمع بين الفكر الاستراتيجي في التخطيط والقدرة التشغيلية الفائقة من خلال مواردنا الذاتية، لضمان أعلى معايير الجودة والسرعة.";
+  "في مظلة الأعمال، نجمع الإبداع والتخطيط والتنفيذ لتقديم تجارب متكاملة في المؤتمرات والمعارض والفعاليات من أول تصور حتى آخر تفصيل، نعمل مع شركائنا لتحويل الأفكار إلى حضور مؤثر وتجارب تستحق التذكر.";
 
 export default function AboutIntroSection() {
   const bodyRef = useRef<HTMLDivElement>(null);

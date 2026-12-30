@@ -18,7 +18,7 @@ const t = {
     rightBadge: "رسالتنا",
     rightHead: "الرسالة",
     rightBody: [
-      "نقدّم في «مظلة الأعمال» حلولًا متكاملة لتخطيط وتنفيذ المعارض والفعاليات، تجمع بين الإبداع في التصميم والكفاءة في التشغيل، لنحوّل أفكار عملائنا إلى تجارب استثنائية تحقق أهدافهم وتترك أثرًا مستدامًا.",
+      "نقدم في مظلة الأعمال حلولًا متكاملة لتخطيط وتنفيذ المعارض والفعاليات، تجمع بين الإبداع في التصميم والكفاءة في التشغيل، لنحوّل أفكار عملائنا إلى تجارب استثنائية تحقق أهدافهم وتترك أثرًا مستدامًا.",
     ],
     btn: "اعرف أكثر عنّا",
   },
@@ -35,7 +35,7 @@ const t = {
     rightBadge: "MISSION",
     rightHead: "Mission",
     rightBody: [
-      'At "Business Umbrella", we provide integrated solutions for planning and implementing exhibitions and events, combining creativity in design and efficiency in operation, to transform our clients\' ideas into exceptional experiences that achieve their goals and leave a sustainable impact.',
+      "At Business Umbrella, we provide integrated solutions for planning and implementing exhibitions and events, combining creativity in design and efficiency in operations to transform our clients' ideas into exceptional experiences that achieve their goals and leave a lasting impact.",
     ],
     btn: "Learn More About Us",
   },

@@ -1,5 +1,6 @@
 import StickyNavbar from "@/components/StickyNavbar";
 import AboutIntroSection from "@/components/sections/AboutIntroSection";
+import WhySection from "@/components/sections/WhySection";
 import ClientsSection from "@/components/sections/ClientsSection";
 import FooterSection from "@/components/sections/FooterSection";
 
@@ -27,6 +28,7 @@ export default function AboutPage() {
       <StickyNavbar />
       <div style={{ paddingTop: "80px" }} />
       <AboutIntroSection />
+      <WhySection />
       <ClientsSection />
       <FooterSection />
     </main>
