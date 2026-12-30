@@ -8,6 +8,7 @@ import styles from "./ProjectDetail.module.css";
 import { useLanguage } from "@/hooks/useLanguage";
 
 const SLIDE_MS = 3600;
+const STALL_MS = 5000; // how often a playing video is checked; one with no progress between checks is stuck
 
 const ui = {
   en: {
@@ -46,20 +47,35 @@ export default function ProjectDetail({ project }: { project: ProjectData }) {
     return () => clearInterval(id);
   }, [active, paused, slides.length, waitsForVideo]);
 
+  // a stalled download fires no error, so watch the playback position
+  useEffect(() => {
+    if (!waitsForVideo) return;
+    let last = -1;
+    const id = setInterval(() => {
+      const v = videoRefs.current[active];
+      // paused means the browser is holding it (off screen, background tab), not a stall
+      if (!v || v.paused) return;
+      if (v.currentTime === last) setStuck((s) => [...s, active]);
+      last = v.currentTime;
+    }, STALL_MS);
+    return () => clearInterval(id);
+  }, [active, waitsForVideo]);
+
   // Videos advance when the current one ends; only the active one plays.
   useEffect(() => {
+    let current = true; // false once the slide changes, which also rejects play()
     videoRefs.current.forEach((v, i) => {
       if (!v) return;
       if (i === active) {
         v.currentTime = 0;
-        v.play().catch((e) => {
-          // AbortError only means the slide changed before playback began
-          if (e.name !== "AbortError") setStuck((s) => [...s, i]);
+        v.play().catch(() => {
+          if (current) setStuck((s) => [...s, i]);
         });
       } else {
         v.pause();
       }
     });
+    return () => { current = false; };
   }, [active]);
 
   useEffect(() => {
@@ -98,8 +114,9 @@ export default function ProjectDetail({ project }: { project: ProjectData }) {
           <div data-reveal className={styles.overviewRight}>
             <div
               className={styles.overviewImgWrap}
-              onMouseEnter={() => setPaused(true)}
-              onMouseLeave={() => setPaused(false)}
+              // mouse only: a tap fires enter with no matching leave
+              onPointerEnter={(e) => e.pointerType === "mouse" && setPaused(true)}
+              onPointerLeave={() => setPaused(false)}
             >
               {slides.map((img, i) => (
                 <div key={i} className={`${styles.overviewSlide} ${i === active ? styles.overviewSlideActive : ""}`}>
@@ -113,7 +130,7 @@ export default function ProjectDetail({ project }: { project: ProjectData }) {
                       muted
                       playsInline
                       preload="auto"
-                      loop={slides.length === 1}
+                      loop={paused || slides.length === 1} // hover holds videos too
                       onEnded={() => setActive((a) => (a + 1) % slides.length)}
                       onPlaying={() => setStuck((s) => s.filter((x) => x !== i))}
                       onError={() => setStuck((s) => [...s, i])}
