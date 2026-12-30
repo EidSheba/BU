@@ -5,18 +5,18 @@ import ProjectsGallery from "@/components/sections/ProjectsGallery";
 export const metadata = {
   title: "Projects — Business Umbrella | Portfolio of Events & Activations",
   description:
-    "Explore Business Umbrella's portfolio: government conferences, world-class sporting events, cultural festivals, and brand activations across Saudi Arabia and the region.",
+    "Explore Business Umbrella's portfolio: conferences, exhibitions, world-class sporting events, cultural festivals, and brand activations across Saudi Arabia and the region.",
   openGraph: {
     title: "Projects — Business Umbrella | Portfolio of Events & Activations",
     description:
-      "Government conferences, sporting events, cultural festivals, and brand activations across Saudi Arabia and the region.",
+      "Conferences, exhibitions, sporting events, cultural festivals, and brand activations across Saudi Arabia and the region.",
     url: "https://umbrella.sa/projects",
   },
   twitter: {
     card: "summary_large_image",
     title: "Projects — Business Umbrella | Portfolio of Events & Activations",
     description:
-      "Government conferences, sporting events, cultural festivals, and brand activations across Saudi Arabia and the region.",
+      "Conferences, exhibitions, sporting events, cultural festivals, and brand activations across Saudi Arabia and the region.",
   },
 };
 

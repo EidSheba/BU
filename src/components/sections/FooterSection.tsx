@@ -111,7 +111,7 @@ export default function FooterSection() {
       <div className={styles.bottom}>
         <span className={styles.copyright} suppressHydrationWarning>
           {isAr
-            ? `© ${new Date().getFullYear()} بيزنس أمبريلا. جميع الحقوق محفوظة.`
+            ? `© ${new Date().getFullYear()} مظلة الأعمال. جميع الحقوق محفوظة.`
             : `© ${new Date().getFullYear()} Business Umbrella. All rights reserved.`}
         </span>
       </div>

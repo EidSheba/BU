@@ -31,7 +31,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: "Business Umbrella",
-  alternateName: "بيزنس أمبريلا",
+  alternateName: "مظلة الأعمال",
   url: "https://umbrella.sa",
   logo: "https://umbrella.sa/images/bu_logo_4.png",
   email: "hello@umbrella.sa",
