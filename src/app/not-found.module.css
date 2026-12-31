@@ -3,7 +3,7 @@
 .root {
   position: relative;
   min-height: 100vh;
-  background: #050505;
+  background: var(--bu-dark);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -40,7 +40,7 @@
   left: 0;
   right: 0;
   height: 3px;
-  background: linear-gradient(to right, transparent, rgba(5, 122, 2, 0.18), transparent);
+  background: linear-gradient(to right, transparent, color-mix(in srgb, var(--bu-green) 18%, transparent), transparent);
   animation: scan 8s linear infinite;
   pointer-events: none;
   z-index: 1;
@@ -89,14 +89,14 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #057a02;
-  box-shadow: 0 0 8px #057a02;
+  background: var(--bu-green);
+  box-shadow: 0 0 8px var(--bu-green);
   animation: pulse 2.4s ease-in-out infinite;
 }
 
 @keyframes pulse {
-  0%, 100% { box-shadow: 0 0 6px #057a02; }
-  50%       { box-shadow: 0 0 18px #057a02, 0 0 36px rgba(5, 122, 2, 0.35); }
+  0%, 100% { box-shadow: 0 0 6px var(--bu-green); }
+  50%       { box-shadow: 0 0 18px var(--bu-green), 0 0 36px color-mix(in srgb, var(--bu-green) 35%, transparent); }
 }
 
 /* ── Giant 404 ── */
@@ -118,7 +118,7 @@
   position: absolute;
   inset: 0;
   color: transparent;
-  -webkit-text-stroke: 1.5px #057a02;
+  -webkit-text-stroke: 1.5px var(--bu-green);
   opacity: 0;
   animation: glitchGreen 5s steps(1) infinite;
 }
@@ -162,13 +162,13 @@
 .divider {
   width: clamp(80px, 12vw, 160px);
   height: 1px;
-  background: linear-gradient(to right, transparent, rgba(5, 122, 2, 0.6), transparent);
+  background: linear-gradient(to right, transparent, color-mix(in srgb, var(--bu-green) 60%, transparent), transparent);
   margin: 2.5rem 0;
 }
 
 /* ── Heading ── */
 .heading {
-  font-size: clamp(1.4rem, 3.5vw, 2.4rem);
+  font-size: var(--text-subheading);
   font-weight: 700;
   color: #ffffff;
   letter-spacing: -0.025em;
@@ -193,7 +193,7 @@
   gap: 0.75rem;
   padding: 0.9rem 2.4rem;
   background: transparent;
-  border: 1px solid rgba(5, 122, 2, 0.5);
+  border: 1px solid color-mix(in srgb, var(--bu-green) 50%, transparent);
   color: #fff;
   font-family: var(--font-sans);
   font-size: 0.7rem;
@@ -209,13 +209,13 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: #057a02;
+  background: var(--bu-green);
   transform: translateX(-101%);
   transition: transform 0.35s cubic-bezier(0.76, 0, 0.24, 1);
 }
 
 .btn:hover {
-  border-color: #057a02;
+  border-color: var(--bu-green);
 }
 
 .btn:hover::before {

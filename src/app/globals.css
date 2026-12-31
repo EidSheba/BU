@@ -28,6 +28,16 @@
 }
 
 /* ─── Arabic Typography (Cairo) ────────────────────────────── */
+/* Latin Light: Amazing Grotesk has no light weight, so light text uses Cairo. */
+@font-face {
+  font-family: "Cairo";
+  src: url("/fonts/Cairo-300-latin.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 @font-face {
   font-family: "Cairo";
   src: url("/fonts/Cairo-300.woff2") format("woff2");
@@ -89,11 +99,19 @@
 
 /* ─── Design tokens ─────────────────────────────────────────── */
 :root {
-  /* Colors */
-  --color-bg: #ffffff;
-  --color-fg: #0a0a0a;
-  --color-primary: #2563eb;
-  --color-primary-hover: #1d4ed8;
+  /* Brand colors (references/BU-Profile-Design-Guidelines.pdf) */
+  --bu-green: #638c1c;
+  --bu-dark: #282828;
+  --bu-white: #ffffff;
+  --bu-blue: #2374ba;
+  --bu-gold: linear-gradient(90deg, #c5a03d, #d4b052, #f1d88a, #ddbb55, #c6a13e);
+  --bu-burgundy: #841724;
+  --bu-purple: #843175;
+  --bu-yellow: #ddc831;
+  --bu-red: #e90529;
+
+  --color-bg: var(--bu-white);
+  --color-fg: var(--bu-dark);
   --color-secondary: #64748b;
   --color-muted: #f1f5f9;
   --color-border: #e2e8f0;
@@ -102,7 +120,15 @@
   --font-sans: "Amazing Grotesk", "Cairo", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: "Amazing Grotesk", "Cairo", monospace;
 
+  /* Type scale */
+  --text-heading: clamp(2rem, 4.3vw, 3.75rem);
+  --text-subheading: clamp(1.375rem, 2.5vw, 2.25rem);
+  --text-intro: clamp(1.125rem, 2vw, 1.5rem);
+  --text-body: clamp(1rem, 1.4vw, 1.125rem);
+  --font-light: "Cairo", system-ui, sans-serif;
+
   /* Spacing scale */
+  --gutter: max(20px, 3.6%);
   --section-padding: clamp(4rem, 8vw, 8rem);
 
   /* Animation */
@@ -112,18 +138,6 @@
   --duration-fast: 200ms;
   --duration-normal: 400ms;
   --duration-slow: 700ms;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-bg: #0a0a0a;
-    --color-fg: #fafafa;
-    --color-primary: #3b82f6;
-    --color-primary-hover: #2563eb;
-    --color-secondary: #94a3b8;
-    --color-muted: #1e293b;
-    --color-border: #1e293b;
-  }
 }
 
 /* ─── Base reset ─────────────────────────────────────────────── */

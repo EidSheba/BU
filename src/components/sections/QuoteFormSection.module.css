@@ -1,7 +1,7 @@
 /* ─── Quote Request Form ──────────────────────────────────────── */
 
 .section {
-  background: #050505;
+  background: var(--bu-dark);
   padding: clamp(4rem, 8vw, 8rem) clamp(2rem, 6vw, 8rem);
   border-top: 1px solid rgba(255, 255, 255, 0.07);
   scroll-margin-top: 80px;
@@ -74,15 +74,15 @@
 }
 
 .stepActive .stepNum {
-  background: #057a02;
-  border-color: #057a02;
-  color: #050505;
+  background: var(--bu-green);
+  border-color: var(--bu-green);
+  color: var(--bu-white);
 }
 
 .stepDone .stepNum {
-  background: rgba(2, 230, 130, 0.12);
-  border-color: rgba(2, 230, 130, 0.4);
-  color: #057a02;
+  background: color-mix(in srgb, var(--bu-green) 12%, transparent);
+  border-color: color-mix(in srgb, var(--bu-green) 40%, transparent);
+  color: var(--bu-green);
 }
 
 .stepLabel {
@@ -115,7 +115,7 @@
   inset-inline-start: 0;
   top: 0;
   height: 100%;
-  background: #057a02;
+  background: var(--bu-green);
   border-radius: 100px;
   transition: width 0.35s ease;
 }
@@ -199,7 +199,7 @@
 }
 
 .required {
-  color: #057a02;
+  color: var(--bu-green);
 }
 
 .input,
@@ -225,8 +225,8 @@
 
 .input:focus,
 .textarea:focus {
-  border-color: #057a02;
-  background: rgba(2, 230, 130, 0.04);
+  border-color: var(--bu-green);
+  background: color-mix(in srgb, var(--bu-green) 4%, transparent);
 }
 
 .input[type="date"]::-webkit-calendar-picker-indicator {
@@ -292,7 +292,7 @@
   margin-top: 0.2rem;
   width: 16px;
   height: 16px;
-  accent-color: #057a02;
+  accent-color: var(--bu-green);
   flex-shrink: 0;
   cursor: pointer;
 }
@@ -341,8 +341,8 @@
   width: 28px;
   height: 28px;
   border-radius: 8px;
-  background: rgba(2, 230, 130, 0.1);
-  color: #057a02;
+  background: color-mix(in srgb, var(--bu-green) 10%, transparent);
+  color: var(--bu-green);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -363,11 +363,11 @@
 }
 
 .helpInline:hover .helpIcon {
-  background: rgba(2, 230, 130, 0.18);
+  background: color-mix(in srgb, var(--bu-green) 18%, transparent);
 }
 
 .helpInline:hover .helpText strong {
-  color: #057a02;
+  color: var(--bu-green);
 }
 
 .primaryBtn,
@@ -388,13 +388,13 @@
 
 .primaryBtn {
   padding: 1rem 2.2rem;
-  background: #057a02;
-  color: #050505;
+  background: var(--bu-green);
+  color: var(--bu-white);
   border: none;
 }
 
 .primaryBtn:hover {
-  background: #00c96e;
+  background: color-mix(in srgb, var(--bu-green) 85%, black);
   transform: translateY(-1px);
 }
 
@@ -431,22 +431,24 @@
   width: 64px;
   height: 64px;
   border-radius: 50%;
-  background: rgba(2, 230, 130, 0.1);
-  border: 1px solid rgba(2, 230, 130, 0.3);
+  background: color-mix(in srgb, var(--bu-green) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--bu-green) 30%, transparent);
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
 .successTitle {
-  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-size: var(--text-subheading);
   font-weight: 800;
   color: #ffffff;
   letter-spacing: -0.025em;
 }
 
 .successSub {
-  font-size: 0.875rem;
+  font-size: var(--text-body);
+  font-family: var(--font-light);
+  font-weight: 300;
   color: rgba(255, 255, 255, 0.35);
   line-height: 1.75;
   max-width: 420px;
@@ -466,7 +468,7 @@
 }
 
 .successRef strong {
-  color: #057a02;
+  color: var(--bu-green);
   letter-spacing: 0.05em;
 }
 

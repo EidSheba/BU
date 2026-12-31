@@ -1,7 +1,7 @@
 /* ─── Services Title — same treatment as the Projects page title ── */
 
 .section {
-  background: #050505;
+  background: var(--bu-dark);
   padding: clamp(7rem, 12vw, 11rem) clamp(1.5rem, 5vw, 6rem) 0;
 }
 
@@ -12,7 +12,7 @@
 
 .title {
   display: block;
-  font-size: clamp(1.8rem, 4.5vw, 4rem);
+  font-size: var(--text-heading);
   font-weight: 900;
   line-height: 1;
   letter-spacing: -0.03em;
@@ -28,14 +28,14 @@
 
 .titleAccent {
   color: transparent;
-  -webkit-text-stroke: 1.5px rgba(2, 230, 130, 0.85);
+  -webkit-text-stroke: 1.5px var(--bu-green);
 }
 
 .bar {
   display: block;
   width: 64px;
   height: 4px;
-  background: #3dcc60;
+  background: var(--bu-green);
   margin: clamp(1.2rem, 2.4vw, 2rem) auto 0;
 }
 

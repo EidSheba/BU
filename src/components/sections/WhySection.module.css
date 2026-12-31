@@ -1,11 +1,11 @@
 /* Colours and type match ClientsSection */
 .section {
-  background: #0a0a0a;
+  background: var(--bu-dark);
   padding: clamp(4rem, 8vw, 7rem) 1.5rem 0;
 }
 
 .title {
-  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-size: var(--text-heading);
   font-weight: 900;
   letter-spacing: -0.02em;
   color: #fff;
@@ -44,8 +44,8 @@
 
 .item:hover {
   transform: translateY(-6px);
-  border-color: #3dcc60;
-  box-shadow: 0 12px 40px rgba(61, 204, 96, 0.18);
+  border-color: var(--bu-green);
+  box-shadow: 0 12px 40px color-mix(in srgb, var(--bu-green) 18%, transparent);
 }
 
 .number {
@@ -61,7 +61,7 @@
   width: 40px;
   height: 40px;
   fill: none;
-  stroke: #3dcc60;
+  stroke: var(--bu-green);
   stroke-width: 1.5;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -78,7 +78,7 @@
   width: 32px;
   height: 3px;
   margin-top: 0.75rem;
-  background: #057a02;
+  background: var(--bu-green);
   transition: width 0.3s ease;
 }
 

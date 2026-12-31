@@ -2,7 +2,7 @@
 
 .section {
   position: relative;
-  background: #050505;
+  background: var(--bu-dark);
   padding: clamp(4rem, 9vh, 7rem) clamp(1.5rem, 6vw, 5rem);
 }
 
@@ -19,7 +19,7 @@
 .heading {
   grid-column: 1 / -1;
   margin: 0;
-  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-size: var(--text-heading);
   font-weight: 900;
   letter-spacing: -0.02em;
   line-height: 1.1;
@@ -68,7 +68,7 @@
   align-items: center;
   gap: 0.5rem;
   padding: 0.65rem 1.1rem;
-  background: #057a02;
+  background: var(--bu-green);
   color: #ffffff;
   font-size: 0.72rem;
   font-weight: 700;
@@ -80,7 +80,7 @@
 }
 
 .mapBtn:hover {
-  background: #3dcc60;
+  background: var(--bu-green);
   transform: translateY(-2px);
 }
 
@@ -125,7 +125,7 @@
 }
 
 .contactValue:hover {
-  color: #057a02;
+  color: var(--bu-green);
 }
 
 /* An ltr-forced value (e.g. phone number) still aligns with its rtl label */
@@ -193,7 +193,7 @@
 .input:focus,
 .textarea:focus {
   outline: none;
-  border-color: #057a02;
+  border-color: var(--bu-green);
   background: rgba(255, 255, 255, 0.06);
 }
 
@@ -204,7 +204,7 @@
   gap: 0.7rem;
   margin-top: 0.5rem;
   padding: 1rem 2rem;
-  background: #057a02;
+  background: var(--bu-green);
   border: none;
   border-radius: 2px;
   font-family: inherit;
@@ -212,13 +212,13 @@
   font-weight: 700;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: #050505;
+  color: var(--bu-white);
   cursor: pointer;
   transition: background 0.25s ease, transform 0.25s ease;
 }
 
 .submit:hover {
-  background: #00ffa0;
+  background: color-mix(in srgb, var(--bu-green) 85%, black);
   transform: translateY(-2px);
 }
 
@@ -242,19 +242,21 @@
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  border: 1px solid rgba(2, 230, 130, 0.4);
-  background: rgba(2, 230, 130, 0.08);
+  border: 1px solid color-mix(in srgb, var(--bu-green) 40%, transparent);
+  background: color-mix(in srgb, var(--bu-green) 8%, transparent);
 }
 
 .successTitle {
-  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  font-size: var(--text-subheading);
   font-weight: 800;
   color: #ffffff;
   letter-spacing: -0.01em;
 }
 
 .successText {
-  font-size: 0.9rem;
+  font-size: var(--text-body);
+  font-family: var(--font-light);
+  font-weight: 300;
   line-height: 1.8;
   color: rgba(255, 255, 255, 0.45);
   max-width: 380px;
@@ -276,8 +278,8 @@
 }
 
 .successReset:hover {
-  color: #057a02;
-  border-color: #057a02;
+  color: var(--bu-green);
+  border-color: var(--bu-green);
 }
 
 /* ── Responsive ── */

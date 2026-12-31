@@ -1,7 +1,7 @@
 /* ─── Projects Gallery ──────────────────────────────────────────── */
 
 .section {
-  background: #050505;
+  background: var(--bu-dark);
   padding: clamp(5.5rem, 9vw, 8rem) clamp(1.5rem, 5vw, 6rem) clamp(4rem, 8vw, 9rem);
 }
 
@@ -13,7 +13,7 @@
 
 .title {
   display: block;
-  font-size: clamp(1.5rem, 3.5vw, 3rem);
+  font-size: var(--text-heading);
   font-weight: 900;
   line-height: 1;
   letter-spacing: -0.03em;
@@ -29,14 +29,14 @@
 
 .titleAccent {
   color: transparent;
-  -webkit-text-stroke: 1.5px rgba(2, 230, 130, 0.85);
+  -webkit-text-stroke: 1.5px var(--bu-green);
 }
 
 .bar {
   display: block;
   width: 64px;
   height: 4px;
-  background: #3dcc60;
+  background: var(--bu-green);
   margin: clamp(1.2rem, 2.4vw, 2rem) auto 0;
 }
 
@@ -89,7 +89,7 @@
   right: 0;
   bottom: 0;
   height: 3px;
-  background: #3dcc60;
+  background: var(--bu-green);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 450ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
@@ -137,7 +137,7 @@
 }
 
 .card:hover .cardAction {
-  color: #3dcc60;
+  color: var(--bu-green);
 }
 
 .card:hover .cardArrow {

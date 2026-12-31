@@ -108,7 +108,7 @@ export default function ContactSection({ withHeading = false }: { withHeading?: 
             <div className={styles.success}>
               <span className={styles.successIcon}>
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                  <path d="M5 13l4 4L19 7" stroke="#057a02" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                  <path d="M5 13l4 4L19 7" style={{ stroke: "var(--bu-green)" }} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </span>
               <h3 className={styles.successTitle}>{t.successTitle}</h3>

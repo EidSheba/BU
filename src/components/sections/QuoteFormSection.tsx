@@ -245,7 +245,7 @@ export default function QuoteFormSection() {
         <div className={styles.success}>
           <div className={styles.successIcon}>
             <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-              <path d="M5 14l7 7L23 7" stroke="#057a02" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+              <path d="M5 14l7 7L23 7" style={{ stroke: "var(--bu-green)" }} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </div>
           <h2 className={styles.successTitle}>{c.successTitle}</h2>

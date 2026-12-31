@@ -71,12 +71,12 @@ export const SERVICES_DATA: ServiceData[] = [
     overview_ar:
       "المناسبات الخاصة والعروض الترفيهية والفعاليات الثقافية والموسمية.",
     features: [
-      "Private Events",
+      "Weddings & Private Events",
       "Entertainment & Performances",
       "Cultural, Heritage & Seasonal Events",
     ],
     features_ar: [
-      "المناسبات الخاصة",
+      "حفلات الزفاف والمناسبات الخاصة",
       "الترفيه والعروض الفنية",
       "الفعاليات الثقافية والتراثية والموسمية",
     ],
@@ -148,7 +148,7 @@ export const SERVICES_DATA: ServiceData[] = [
     features: [
       "Technical Production & AV Solutions",
       "Entrance Gates & Temporary Structures",
-      "Stages, Platforms & decorations designing & Fabrication",
+      "Stages, Platforms, & decorations designing & Fabrication",
     ],
     features_ar: [
       "الإنتاج التقني والصوت والإضاءة والشاشات",

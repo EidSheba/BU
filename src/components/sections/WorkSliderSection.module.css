@@ -102,7 +102,7 @@
   font-weight: 700;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: #057a02;
+  color: var(--bu-green);
   margin-bottom: 1rem;
 }
 
@@ -137,7 +137,7 @@
 }
 
 .dotActive {
-  background: #057a02;
+  background: var(--bu-green);
   width: 2.8rem;
 }
 

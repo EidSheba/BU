@@ -14,11 +14,11 @@
 }
 
 .backLink:hover {
-  color: #057a02;
+  color: var(--bu-green);
 }
 
 .title {
-  font-size: clamp(2.2rem, 4.5vw, 4.5rem);
+  font-size: var(--text-heading);
   font-weight: 800;
   line-height: 1.1;
   letter-spacing: -0.03em;
@@ -28,7 +28,7 @@
 
 /* ── Body ── */
 .body {
-  background: #050505;
+  background: var(--bu-dark);
 }
 
 /* ── Overview ── */
@@ -47,10 +47,11 @@
 }
 
 .overviewText {
-  font-size: clamp(1.2rem, 1.8vw, 1.6rem);
+  font-size: var(--text-intro);
+  font-family: var(--font-light);
+  font-weight: 300;
   color: rgba(255, 255, 255, 0.7);
   line-height: 1.85;
-  font-weight: 400;
   white-space: pre-line;
 }
 
@@ -103,7 +104,7 @@
   height: 46px;
   border-radius: 50%;
   border: 1px solid rgba(255, 255, 255, 0.25);
-  background: rgba(5, 5, 5, 0.45);
+  background: color-mix(in srgb, var(--bu-dark) 45%, transparent);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   color: #ffffff;
@@ -113,8 +114,8 @@
 }
 
 .overviewArrow:hover {
-  background: #057a02;
-  border-color: #057a02;
+  background: var(--bu-green);
+  border-color: var(--bu-green);
   opacity: 1;
   transform: scale(1.08);
 }
@@ -150,7 +151,7 @@
 
 .overviewDotActive {
   width: 32px;
-  background: #057a02;
+  background: var(--bu-green);
 }
 
 /* ── Highlights ── */
@@ -183,13 +184,15 @@
   font-size: 0.65rem;
   font-weight: 700;
   letter-spacing: 0.15em;
-  color: #057a02;
+  color: var(--bu-green);
   flex-shrink: 0;
   margin-top: 2px;
 }
 
 .featureText {
-  font-size: clamp(0.9rem, 1.2vw, 1.05rem);
+  font-size: var(--text-body);
+  font-family: var(--font-light);
+  font-weight: 300;
   color: rgba(255, 255, 255, 0.65);
   line-height: 1.5;
 }
@@ -235,11 +238,7 @@
   }
 }
 
-@media (max-width: 540px) {
-  .title {
-    font-size: clamp(2rem, 10vw, 3rem);
-  }
-  .galleryGrid {
+@media (max-width: 540px) {  .galleryGrid {
     grid-template-columns: 1fr;
   }
 }

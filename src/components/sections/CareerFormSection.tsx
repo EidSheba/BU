@@ -213,7 +213,7 @@ function FileUploadField({
       <label htmlFor={id} className={styles.fileLabel}>
         <span className={styles.fileLabelIcon}>
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M8 1v9M4 6l4-5 4 5M2 12h12v2H2v-2z" stroke="#057a02" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M8 1v9M4 6l4-5 4 5M2 12h12v2H2v-2z" style={{ stroke: "var(--bu-green)" }} strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </span>
         <span className={styles.fileLabelText}>
@@ -260,7 +260,7 @@ export default function CareerFormSection() {
         <div className={styles.success}>
           <div className={styles.successIcon}>
             <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-              <path d="M5 14l7 7L23 7" stroke="#057a02" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+              <path d="M5 14l7 7L23 7" style={{ stroke: "var(--bu-green)" }} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </div>
           <h2 className={styles.successTitle}>{c.successTitle}</h2>

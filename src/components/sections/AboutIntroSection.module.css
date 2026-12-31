@@ -11,10 +11,10 @@
 
 .title {
   display: block;
-  font-size: clamp(2rem, 5.5vw, 5rem);
+  font-size: var(--text-heading);
   font-weight: 900;
   letter-spacing: -0.01em;
-  color: #0a0a0a;
+  color: var(--bu-dark);
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -60,15 +60,16 @@
   display: block;
   width: 64px;
   height: 4px;
-  background: #3dcc60;
+  background: var(--bu-green);
   margin: 0 auto clamp(1.5rem, 3vw, 2.5rem);
 }
 
 .text {
-  font-size: clamp(1.05rem, 1.8vw, 1.45rem);
-  font-weight: 500;
+  font-size: var(--text-intro);
+  font-family: var(--font-light);
+  font-weight: 300;
   line-height: 1.8;
-  color: #0a0a0a;
+  color: var(--bu-dark);
 }
 
 :global(html[dir="rtl"]) .text {

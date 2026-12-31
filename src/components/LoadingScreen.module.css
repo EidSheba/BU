@@ -94,7 +94,7 @@
 .divider {
   width: 2px;
   height: clamp(1.6rem, 3.5vw, 3.5rem);
-  background: #057a02;
+  background: var(--bu-green);
   will-change: opacity;
   opacity: 0;
   animation: fadeIn 0.5s ease forwards 0.95s;
@@ -119,7 +119,7 @@
   font-weight: 600;
   letter-spacing: 0.32em;
   text-transform: uppercase;
-  color: #057a02;
+  color: var(--bu-green);
   will-change: opacity;
   opacity: 0;
   animation: fadeIn 0.6s ease forwards 1.2s;
@@ -161,7 +161,7 @@
 .bar {
   position: absolute;
   inset: 0;
-  background: #057a02;
+  background: var(--bu-green);
   transform-origin: left center;
   will-change: transform;
   transform: scaleX(0);
@@ -172,7 +172,7 @@
   font-size: clamp(0.5rem, 0.9vw, 0.6rem);
   font-weight: 600;
   letter-spacing: 0.25em;
-  color: #057a02;
+  color: var(--bu-green);
   font-variant-numeric: tabular-nums;
   line-height: 1;
 }

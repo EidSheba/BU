@@ -3,7 +3,7 @@
    ═══════════════════════════════════════════════════════════════ */
 
 .section {
-  background: #0a0a0a;
+  background: var(--bu-dark);
   padding: clamp(4rem, 8vw, 7rem) 0;
   overflow: hidden;
 }
@@ -16,7 +16,7 @@
 }
 
 .title {
-  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-size: var(--text-heading);
   font-weight: 900;
   letter-spacing: -0.02em;
   color: #fff;
