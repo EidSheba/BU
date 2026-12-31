@@ -60,7 +60,7 @@
   margin: 0;
   flex-shrink: 0;
   direction: ltr;
-  animation: marquee 70s linear infinite;
+  animation: marquee 77s linear infinite;
 }
 
 @keyframes marquee {
@@ -93,7 +93,7 @@
 
   .list {
     gap: clamp(2rem, 5vw, 4rem);
-    animation-duration: 50s;
+    animation-duration: 55s;
   }
 }
 

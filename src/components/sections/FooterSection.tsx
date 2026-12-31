@@ -43,7 +43,7 @@ export default function FooterSection() {
       <div className={styles.grid}>
 
         {/* Brand */}
-        <div className={styles.brand}>
+        <div className={styles.brand} data-reveal="rise">
           <div className={styles.logoWrap}>
             <Image
               src="/images/bu_logo_4.png"
@@ -68,7 +68,7 @@ export default function FooterSection() {
         </div>
 
         {/* Navigation */}
-        <div className={styles.col}>
+        <div className={styles.col} data-reveal="rise" data-step="1">
           <span className={styles.colLabel}>{isAr ? "روابط" : "Navigation"}</span>
           {NAV.map(({ label_en, label_ar, href }) => (
             <Link key={label_en} href={href} className={styles.navLink}>
@@ -78,7 +78,7 @@ export default function FooterSection() {
         </div>
 
         {/* Contact */}
-        <div className={styles.col}>
+        <div className={styles.col} data-reveal="rise" data-step="2">
           <span className={styles.colLabel}>{isAr ? "تواصل معنا" : "Get in touch"}</span>
 
           <div className={styles.contactItem}>

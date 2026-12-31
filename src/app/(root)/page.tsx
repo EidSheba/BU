@@ -1,17 +1,16 @@
 import type { Metadata } from "next";
-import HeroSection from "@/components/sections/HeroSection";
-import ScrollRevealText from "@/components/sections/ScrollRevealText";
-import StackSection from "@/components/sections/StackSection";
-import WorkSliderSection from "@/components/sections/WorkSliderSection";
-import AboutIntroSection from "@/components/sections/AboutIntroSection";
-import WhySection from "@/components/sections/WhySection";
-import ServicesTitle from "@/components/sections/ServicesTitle";
-import ServicesListSection from "@/components/sections/ServicesListSection";
-import ProjectsBento from "@/components/sections/ProjectsBento";
-import ClientsSection from "@/components/sections/ClientsSection";
-import ContactSection from "@/components/sections/ContactSection";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import Cover from "@/components/home/Cover";
+import HomeReveal from "@/components/home/HomeReveal";
+import { About, IndexSection, Mission, UnderOneUmbrella, YearOfWater } from "@/components/home/Intro";
+import { Services, Weddings, Why } from "@/components/home/Offer";
+import { BackCover, Clients, Contact, Projects } from "@/components/home/Work";
 import FooterSection from "@/components/sections/FooterSection";
 import StickyNavbar from "@/components/StickyNavbar";
+
+// inlined, so the cover can reveal the drawing part by part
+const DRAWING = readFileSync(join(process.cwd(), "public/images/brand/cover-drawing.svg"), "utf8");
 
 export const metadata: Metadata = {
   title: "Business Umbrella | Event Management & Creative Agency — Saudi Arabia",
@@ -33,23 +32,22 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <main>
+    <HomeReveal>
       <StickyNavbar />
-      <HeroSection />
-      <ScrollRevealText
-        group2={["one umbrella", "endless ideas"]}
-        group2_ar={["مظلة واحدة", "أفكار بلا حدود"]}
-      />
-      <AboutIntroSection />
-      <StackSection />
-      <WhySection />
-      <ServicesTitle as="h2" />
-      <ServicesListSection />
-      <WorkSliderSection />
-      <ProjectsBento />
-      <ClientsSection />
-      <ContactSection withHeading />
+      <Cover drawing={DRAWING} />
+      <UnderOneUmbrella />
+      <IndexSection />
+      <YearOfWater />
+      <About />
+      <Mission />
+      <Services />
+      <Weddings />
+      <Why />
+      <Projects />
+      <Clients />
+      <Contact />
+      <BackCover />
       <FooterSection />
-    </main>
+    </HomeReveal>
   );
 }

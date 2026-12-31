@@ -180,28 +180,6 @@ textarea {
   }
 }
 
-/* ─── Grid Section ──────────────────────────────────────────── */
-
-/* gs-wrapper mirrors StackSection .wrapper */
-.gs-wrapper {
-  margin-top: -200vh;
-  position: relative;
-  z-index: 20;
-  height: 200vh;
-}
-
-/* gs-wrapper and gs-card keep their stacking mechanics on mobile */
-
-/* gs-card mirrors StackSection .card */
-.gs-card {
-  position: -webkit-sticky;
-  position: sticky;
-  top: 0;
-  overflow: hidden;
-  background: #000;
-  transform: translateY(100vh);
-}
-
 /* ─── RTL (Arabic) overrides ─────────────────────────────── */
 
 [dir="rtl"],
@@ -209,15 +187,4 @@ textarea {
   --font-sans: "Cairo", "Amazing Grotesk", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: "Cairo", "Amazing Grotesk", monospace;
   font-family: var(--font-sans);
-}
-
-/* Zero out letter-spacing for Arabic typography */
-[dir="rtl"] .gs-heading {
-  letter-spacing: 0;
-}
-
-/* Arabic headline: allow text to wrap naturally */
-/* Tight inline-block wrapper for headline word measurement */
-.ar-word-inner {
-  display: inline-block;
 }

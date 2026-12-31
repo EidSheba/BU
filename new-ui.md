@@ -14,11 +14,11 @@ Approved by the user on 2026-12-31. No app code had been changed when this was w
 - [x] Phase 0: sync `main`, add references
 - [x] Phase 1: brand basics
 - [x] Phase 2: artwork export
-- [ ] Phase 3: shared pieces
-- [ ] Phase 4: home page sections
-- [ ] Phase 5: photos (**blocked until the user gives the folder path**)
-- [ ] Animation (built together with phases 3 and 4)
-- [ ] Phase 6: verification
+- [x] Phase 3: shared pieces
+- [x] Phase 4: home page sections
+- [x] Phase 5: photos (2 service photos and 3 small project photos still need originals: see Open items)
+- [x] Animation (built together with phases 3 and 4)
+- [x] Phase 6: verification
 
 Phases 1 to 4 do not need the Drive photos. Use current repo images or placeholders until Phase 5.
 
@@ -30,7 +30,7 @@ Phases 1 to 4 do not need the Drive photos. Use current repo images or placehold
 | Branch | Work on `main`. `origin/dev` is merged into it. |
 | Fonts | Use the profile's font, 29LT Bukra, on the whole site, from licensed web font files (see Open items). Do not extract it from the PDF: it is a commercial font. Keep Amazing Grotesk and Cairo until the files arrive. |
 | Light body text | Add Cairo Light (300) Latin subset. The repo's Cairo files cover Arabic only. |
-| Drive photos | The user downloads and extracts them. Ask for the path. |
+| Drive photos | Downloaded and extracted to `~/Downloads/BU-image-library/` on 2026-12-31. |
 | Icons and drawings | Export SVGs from the PDFs. |
 | Scope | New colors and type scale apply to the whole site. New layout applies to the home page only. |
 | Language | Keep the AR/EN switch. Section titles show both languages; body text follows the switch. The user confirmed this exception to the profile. |
@@ -46,7 +46,8 @@ Phases 1 to 4 do not need the Drive photos. Use current repo images or placehold
 
 - 29LT Bukra web font files (Light, Regular, Bold) and a licence that covers the website. The repo is public, so check that the licence allows committing them.
 - `public/videos/BU-2.mp4` and `public/videos/IEC EXPO.mp4` (about 146 MB) are not referenced in `src`. Delete only after an explicit yes.
-- The cover subtitle "إدارة وتنظيم المعارض والمؤتمرات" has no English version in the profile. Proposed: "Exhibitions & Conferences Management and Organisation".
+- Two profile service photos are not in the Drive folder in any form: the STC signing (promotion 1) and the event hall (fabrication 3). The PDF copies are only 375x279, so the site keeps its current photos there.
+- `projects/iec-360-1.jpg`, `iec-360-2.jpg` and `iec-expo-2022-2.jpg` are about 340-390 px and have no larger original in the Drive folder.
 
 ## Phase 1: brand basics
 
@@ -131,9 +132,18 @@ Done in Phase 2 (files in `public/images/brand/` unless noted):
 
 Put new home components in `src/components/home/`.
 
-- [ ] `SectionDivider`: three slanted photo panels with the accent shape, thin line and corner triangle in the section color; Arabic title, short rule, English title. Use `next/image` with a CSS mask from the exported shapes. Keep the same shape on phones.
-- [ ] `SectionHeader`: English left, thin line, Arabic right, in the section color. Force `dir="ltr"` so it does not flip.
-- [ ] `UmbrellaFrame`: photo masked to the octagon, with a soft `drop-shadow` on a wrapper.
+- [x] `SectionDivider`: three slanted photo panels with the accent shape, thin line and corner triangle in the section color; Arabic title, short rule, English title. Use `next/image` with a CSS mask from the exported shapes. Keep the same shape on phones.
+- [x] `SectionHeader`: English left, thin line, Arabic right, in the section color. Force `dir="ltr"` so it does not flip.
+- [x] `UmbrellaFrame`: photo masked to the octagon, with a soft `drop-shadow` on a wrapper.
+
+Done in Phases 3 and 4 (not committed yet):
+
+- Code is in `src/components/home/`: `useReveal.ts` (all scroll animation, driven by `data-reveal`, `data-step`, `data-scrub`, `data-loop`), `shared.tsx`, `Cover.tsx`, `Intro.tsx`, `Offer.tsx`, `Work.tsx`.
+- Placeholders until Phase 5: divider photos are current repo images; the Why BU dunes are a CSS gradient.
+- Extra artwork, all PNG: `brand/icons/why-1..6`, `brand/projects/<slug>` (project page logos), `brand/signature-{ar,en}`.
+- `projects.ts` text now matches the profile. The three IEC entries have a `profile` field (title and edition) for the home page; the list pages keep the titles with years.
+- `ClientsSection.tsx` exports `LOGOS` (53, profile order); `/about` shows the same list.
+- The English cover subtitle, "Exhibitions & Conferences Management and Organisation", is not in the profile; the user approved it on 2026-12-31.
 
 ## Phase 4: home page
 
@@ -223,26 +233,46 @@ The user asked that everything be animated professionally. That means every home
 
 ## Phase 5: photos
 
-The image library link was removed from the repo copy of the guidelines, because the repo is public. Ask the user for it, or for the extracted folder. It has three folders: `صور الأعمال` (projects), `صور الخدمات` (services), `صور الفواصل` (dividers, one subfolder per section, including two wedding folders and an untitled one; match them to the PDF by eye).
+The originals are in `~/Downloads/BU-image-library/` (112 files, about 300 MB: 91 png, 2 PNG, 8 jpg, 8 jpeg, 2 pdf, 1 tif). On a machine without that folder, ask the user for the image library link (it was removed from the repo copy of the guidelines, because the repo is public).
+
+Three folders, with the brackets in their names:
+
+- `[ صور الأعمال ]`: projects, 22 subfolders.
+- `[ صور الخدمات ]`: services, 9 subfolders.
+- `[ صور الفواصل ]`: dividers, 9 subfolders, including two wedding folders and an untitled one. Match them to the PDF by eye.
+
+The photos have not been opened or processed yet.
 
 **Faces:** every face blurred in the profile must be blurred on the site, especially children. Drive originals may not be blurred. Never add an unblurred original to the repo.
 
 **Processing:** JPEG quality 80, longest side at most 1920 px, orientation applied, metadata stripped. Divider photos are black and white, except Weddings.
 
-- [ ] Divider sets of 3 for PDF p5, p8, p10, p20, p21, p27, p50 (none are in the repo).
-- [ ] Why BU dunes background (p24–25).
-- [ ] Service photos that differ from the profile: `design-booth-fabrication-1`, `fabrication-execution-1..3`, `promotion-corporate-events-1`, `setup-onsite-operations-2`.
-- [ ] Compare the Weddings and all 22 projects' photos with the profile; replace any that differ (not yet checked one by one).
+- [x] Divider sets of 3 for PDF p5, p8, p10, p20, p21, p27, p50 (none are in the repo).
+- [x] Why BU dunes background (p24–25).
+- [x] Service photos that differ from the profile. Four use the black-and-white Drive shots (user, 2026-12-31: use Drive images where the PDF copy is tiny); two are in Open items: `design-booth-fabrication-1`, `fabrication-execution-1..3`, `promotion-corporate-events-1`, `setup-onsite-operations-2`.
+- [x] Compare the Weddings and all 22 projects' photos with the profile; replace any that differ.
+
+Done in Phase 5:
+
+- New: `images/dividers/` (20 files), `images/why-bu/{why,bu}.jpg`, `weddings/stage.jpg`; larger copies of `camel-club`, `camel-club-1` and `riyadh-season-sponsors-ceremony`. All from the Drive originals, JPEG quality 90. Faces checked: blurred.
+- All images must be high quality (user, 2026-12-31): `next.config.ts` serves quality 90, and `sizes` allows for `object-fit: cover` cropping.
+- Project logos and signatures re-exported from the PDF at 240 px tall. A few logos are small bitmaps inside the PDF and stay soft.
+- Project photo order follows the profile (`PHOTO_ORDER` in `Work.tsx`); IEC Tujjar shows 4.
 
 ## Phase 6: verification
 
 Run `npm run lint` before the first change to record the starting state.
 
-- [ ] `npm run build` passes (the build also refreshes `.next`, which held a stale type pointing at the removed `services/[slug]` page).
-- [ ] `node scripts/check-content.mjs` passes.
-- [ ] `npm run lint` shows nothing new.
-- [ ] Screenshots at 375 px and 1440 px, in Arabic and English, compared with the PDF pages.
-- [ ] No horizontal page scroll; long Arabic and English titles wrap.
-- [ ] Index links land on the right sections.
-- [ ] Every row of the animation table works in both languages, stays smooth on a throttled CPU, and is off with reduced motion.
-- [ ] `/about`, `/services`, `/projects`, `/contact`, `/quote`, `/career` still look right with the new colors.
+- [x] `npm run build` passes (the build also refreshes `.next`, which held a stale type pointing at the removed `services/[slug]` page).
+- [x] `node scripts/check-content.mjs` passes.
+- [x] `npm run lint` shows nothing new.
+- [x] Screenshots at 375 px and 1440 px, in Arabic and English, compared with the PDF pages.
+- [x] No horizontal page scroll; long Arabic and English titles wrap.
+- [x] Index links land on the right sections.
+- [x] Every row of the animation table works in both languages, stays smooth on a throttled CPU, and is off with reduced motion.
+
+Animation check (2026-12-31, headless Chromium, 375 and 1440 px, AR and EN): all 544 reveals finish, scroll effects and loops run, reduced motion and no-JavaScript show everything. Fixed: wipe direction after a live language switch; contact inputs had no hover state.
+- Desktop scrolling at 4x CPU throttle on an Intel HD 3000: p95 frame about 50 ms (about 24 ms with motion off), median about 30 ms. Removing the divider parallax made no difference there.
+- Measure on a GPU (`--use-angle=gl`): software rendering roughly doubles the p95 because of the divider masks.
+- Not checked on a real phone.
+- [x] `/about`, `/services`, `/projects`, `/contact`, `/quote`, `/career` still look right with the new colors.

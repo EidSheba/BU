@@ -9,12 +9,15 @@ export interface ProjectData {
   gallery: string[];
   /** When set, the detail page shows these videos, auto-playing, above the image gallery. */
   videos?: string[];
+  /** Wording of the profile page, where it differs from the list title. */
+  profile?: { title: string; title_ar: string; edition: string; edition_ar: string };
 }
 
 export const PROJECTS_DATA: ProjectData[] = [
   {
     id: "01",
     slug: "iec-360",
+    profile: { title: "IEC Tujjar", title_ar: "معرض تجّار الدولي", edition: "3rd Edition – 2026", edition_ar: "النسخة الثالثة - 2026" },
     title: "IEC Tujjar Expo 2026",
     title_ar: "معرض تجّار الدولي 2026",
     overview:
@@ -55,9 +58,9 @@ export const PROJECTS_DATA: ProjectData[] = [
     title: "King Salman World Chess Championships",
     title_ar: "بطولة كأس الملك سلمان للشطرنج",
     overview:
-      "Our production team managed the venue setup and event operations, providing gifts, awards, printed materials, lighting, sound systems, and experienced event organizers to ensure a successful tournament.",
+      "Our team managed the venue setup and event operations, providing gifts, awards, printed materials, lighting, sound systems, and experienced event organizers to ensure a successful tournament.",
     overview_ar:
-      "تولّى فريق الإنتاج تجهيز الموقع وإدارته مع توفير الهدايا والجوائز والمطبوعات، إلى جانب أنظمة الإضاءة والصوت ومنظمين محترفين لضمان نجاح البطولة",
+      "تولّى فريقنا تجهيز الموقع وإدارته مع توفير الهدايا والجوائز والمطبوعات، إلى جانب أنظمة الإضاءة والصوت ومنظمين محترفين لضمان نجاح البطولة",
     heroImg: "/images/projects/chess-championship.jpg",
     gallery: ["/images/projects/chess-championship-1.jpg", "/images/projects/chess-championship-2.jpg"],
   },
@@ -100,6 +103,7 @@ export const PROJECTS_DATA: ProjectData[] = [
   {
     id: "08",
     slug: "iec-expo-2024",
+    profile: { title: "International E-Commerce Expo", title_ar: "المعرض الدولي للتجارة", edition: "2nd Edition – 2024", edition_ar: "النسخة الثانية - 2024" },
     title: "International E-Commerce Expo 2024",
     title_ar: "المعرض الدولي للتجارة 2024",
     overview:
@@ -113,7 +117,7 @@ export const PROJECTS_DATA: ProjectData[] = [
     id: "09",
     slug: "suse-experts-days",
     title: "SUSE Expert Days",
-    title_ar: "أيام الخبراء SUSE",
+    title_ar: "أيام الخبراء",
     overview:
       "We managed the conference from start to finish, including venue arrangements, design, permits, registration, guest reception, promotional gifts, and post-event reports.",
     overview_ar:
@@ -184,6 +188,7 @@ export const PROJECTS_DATA: ProjectData[] = [
   {
     id: "15",
     slug: "iec-expo-2022",
+    profile: { title: "International E-Commerce Expo", title_ar: "المعرض الدولي للتجارة", edition: "1st Edition – 2022", edition_ar: "النسخة الأولى - 2022" },
     title: "International E-Commerce Expo 2022",
     title_ar: "المعرض الدولي للتجارة 2022",
     overview:
@@ -211,7 +216,7 @@ export const PROJECTS_DATA: ProjectData[] = [
     title: "Professional Bull Riders",
     title_ar: "محترفو ركوب الثيران",
     overview:
-      "As part of the King Abdulaziz Camel Festival, we welcomed competitors participating in the Rice Bowl horse and bull riding event, deploying a skilled Saudi team at arrival halls to ensure a smooth and enjoyable experience.",
+      "As part of the King Abdulaziz Camel Festival, we welcomed competitors participating in the Rice Bull Riding Co horse and bull riding event, deploying a skilled Saudi team at arrival halls to ensure a smooth and enjoyable experience.",
     overview_ar:
       "كجزء من مهرجان الملك عبدالعزيز للإبل شهدنا في حدث ركوب الخيل والثيران «رايس بول» الترحيب بالمتنافسين عند وصولهم، من خلال وضع فريق من الشباب السعوديين المتمكنين في صالات الوصول لضمان تجربة سلسة وممتعة",
     heroImg: "/images/projects/rice-bull-riding-co.jpg",
@@ -223,7 +228,7 @@ export const PROJECTS_DATA: ProjectData[] = [
     title: "Founding Day Celebration – Brooke House College Riyadh",
     title_ar: "حفل يوم التأسيس – مدرسة بروك هاوس العالمية",
     overview:
-      "Business Umbrella contributed to delivering the Founding Day Celebration at Brooke House International School in Riyadh, showcasing Saudi history and cultural heritage within a multicultural school environment.",
+      "Business Umbrella contributed to delivering the Founding Day Celebration at Brooke House College Riyadh, showcasing Saudi history and cultural heritage within a multicultural school environment.",
     overview_ar:
       "شاركت مظلة الأعمال في تنفيذ احتفال يوم التأسيس بمدرسة بروك هاوس العالمية بالرياض للتعريف بتاريخ المملكة وتراثها ضمن بيئة مدرسية متعددة الثقافات",
     heroImg: "/images/projects/founding-day-brooke-house.jpg",

@@ -5,7 +5,7 @@ import Image from "next/image";
 import styles from "./LoadingScreen.module.css";
 import { useLanguage } from "@/hooks/useLanguage";
 
-export default function LoadingScreen({ ready }: { ready: boolean }) {
+export default function LoadingScreen({ ready, onDone }: { ready: boolean; onDone?: () => void }) {
   const lang = useLanguage();
   const isAr = lang === "ar";
   const [leaving, setLeaving] = useState(false);
@@ -17,6 +17,7 @@ export default function LoadingScreen({ ready }: { ready: boolean }) {
     if (leavingRef.current) return;
     leavingRef.current = true;
     setLeaving(true);
+    onDone?.();
     setTimeout(() => setGone(true), 1100);
   };
 
@@ -60,7 +61,9 @@ export default function LoadingScreen({ ready }: { ready: boolean }) {
   if (gone) return null;
 
   return (
-    <>
+    <div data-loader>
+      {/* without JavaScript the panels would never open */}
+      <noscript><style>{"[data-loader]{display:none}"}</style></noscript>
       <div className={`${styles.panelTop}${leaving ? ` ${styles.panelTopLeaving}` : ""}`} />
       <div className={`${styles.panelBottom}${leaving ? ` ${styles.panelBottomLeaving}` : ""}`} />
 
@@ -93,6 +96,6 @@ export default function LoadingScreen({ ready }: { ready: boolean }) {
         </div>
 
       </div>
-    </>
+    </div>
   );
 }

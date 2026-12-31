@@ -1,0 +1,124 @@
+/* ── Section divider ─────────────────────────────────────────── */
+.divider {
+  padding: clamp(3rem, 8vw, 7rem) 0 clamp(2rem, 5vw, 4rem);
+  overflow: hidden;
+  scroll-margin-top: 80px;
+}
+
+.dividerTitle {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  max-width: 1400px;
+  margin: 0 auto clamp(1.5rem, 4vw, 3rem);
+  padding: 0 var(--gutter);
+  color: var(--bu-burgundy);
+  font-size: var(--text-heading);
+  line-height: 1.35;
+}
+
+/* the box the titles rise out of */
+.clip {
+  display: block;
+  overflow: hidden;
+}
+
+.clip > span {
+  display: block;
+}
+
+.clip > [lang="ar"] {
+  font-family: "Cairo", system-ui, sans-serif;
+}
+
+.clip > [lang="en"] {
+  font-family: "Amazing Grotesk", system-ui, sans-serif;
+}
+
+.shortRule {
+  width: clamp(48px, 7vw, 90px);
+  height: 2px;
+  background: currentColor;
+  transform-origin: left;
+}
+
+.frame {
+  position: relative;
+  max-width: 1400px;
+  aspect-ratio: 1434 / 724;
+  margin: 0 auto;
+}
+
+.layer,
+.accent {
+  position: absolute;
+  inset: 0;
+  mask-size: 100% 100%;
+  -webkit-mask-size: 100% 100%;
+  mask-repeat: no-repeat;
+  -webkit-mask-repeat: no-repeat;
+}
+
+.accent {
+  background: var(--accent);
+}
+
+.photo {
+  position: absolute;
+  top: 23.4%;
+  height: 70.4%;
+}
+
+/* taller than its box, so the parallax never shows an edge */
+.photoInner {
+  position: absolute;
+  inset: -6% 0;
+}
+
+/* black and white is baked into the files, which keeps the green on the BU marks */
+.photoInner img {
+  object-fit: cover;
+}
+
+/* ── Section header ──────────────────────────────────────────── */
+.header {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.6rem, 2vw, 1.5rem);
+  width: 100%;
+  padding: 1.5rem var(--gutter);
+  color: var(--accent);
+  font-family: var(--font-light);
+  font-size: clamp(0.85rem, 1.2vw, 1.05rem);
+  white-space: nowrap;
+}
+
+.darkText {
+  color: var(--bu-dark);
+}
+
+.rule {
+  flex: 1;
+  height: 1px;
+  background: color-mix(in srgb, var(--accent) 60%, transparent);
+}
+
+/* ── Octagon photo frame ─────────────────────────────────────── */
+.umbrella {
+  display: block;
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.28));
+  transition: filter var(--duration-normal) var(--ease-gentle);
+}
+
+.umbrellaMask {
+  display: block;
+  position: relative;
+  aspect-ratio: 265.6 / 266.7;
+  mask: url(/images/brand/frame-octagon.svg) center / 100% 100% no-repeat;
+  -webkit-mask: url(/images/brand/frame-octagon.svg) center / 100% 100% no-repeat;
+}
+
+.umbrellaMask img {
+  object-fit: cover;
+}

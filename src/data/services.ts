@@ -131,7 +131,7 @@ export const SERVICES_DATA: ServiceData[] = [
       "التصميم ثنائي وثلاثي الأبعاد",
     ],
     images: [
-      "/images/services/design-booth-fabrication-1.jpg",
+      "/images/dividers/booths.jpg",
       "/images/services/design-booth-fabrication-2.jpg",
       "/images/services/design-booth-fabrication-3.jpg",
     ],
@@ -156,8 +156,8 @@ export const SERVICES_DATA: ServiceData[] = [
       "تصنيع المسارح والمنصات والديكور",
     ],
     images: [
-      "/images/services/fabrication-execution-1.jpg",
-      "/images/services/fabrication-execution-2.jpg",
+      "/images/dividers/about-1.jpg",
+      "/images/dividers/mission-3.jpg",
       "/images/services/fabrication-execution-3.jpg",
     ],
   },
@@ -182,7 +182,7 @@ export const SERVICES_DATA: ServiceData[] = [
     ],
     images: [
       "/images/services/setup-onsite-operations-1.jpg",
-      "/images/services/setup-onsite-operations-2.jpg",
+      "/images/dividers/clients-2.jpg",
       "/images/services/setup-onsite-operations-3.jpg",
     ],
   },
