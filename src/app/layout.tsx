@@ -53,12 +53,13 @@ export default async function RootLayout({
   children: React.ReactNode;
 }>) {
   const cookieStore = await cookies();
-  const isAr = cookieStore.get("bu-lang")?.value === "ar";
+  // Arabic unless the visitor chose English
+  const lang: Lang = cookieStore.get("bu-lang")?.value === "en" ? "en" : "ar";
 
   return (
     <html
-      lang={isAr ? "ar" : "en"}
-      dir={isAr ? "rtl" : "ltr"}
+      lang={lang}
+      dir={lang === "ar" ? "rtl" : "ltr"}
       className="h-full antialiased"
       suppressHydrationWarning
     >
@@ -102,7 +103,7 @@ export default async function RootLayout({
             gtag('config', 'G-0W3JXR0FBB');
           `}
         </Script>
-        <LangProvider initialLang={isAr ? "ar" : "en"}>
+        <LangProvider initialLang={lang}>
           {children}
           <WhatsAppButton />
         </LangProvider>

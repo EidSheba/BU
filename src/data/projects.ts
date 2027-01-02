@@ -9,15 +9,12 @@ export interface ProjectData {
   gallery: string[];
   /** When set, the detail page shows these videos, auto-playing, above the image gallery. */
   videos?: string[];
-  /** Wording of the profile page, where it differs from the list title. */
-  profile?: { title: string; title_ar: string; edition: string; edition_ar: string };
 }
 
 export const PROJECTS_DATA: ProjectData[] = [
   {
     id: "01",
     slug: "iec-360",
-    profile: { title: "IEC Tujjar", title_ar: "معرض تجّار الدولي", edition: "3rd Edition – 2026", edition_ar: "النسخة الثالثة - 2026" },
     title: "IEC Tujjar Expo 2026",
     title_ar: "معرض تجّار الدولي 2026",
     overview:
@@ -103,7 +100,6 @@ export const PROJECTS_DATA: ProjectData[] = [
   {
     id: "08",
     slug: "iec-expo-2024",
-    profile: { title: "International E-Commerce Expo", title_ar: "المعرض الدولي للتجارة", edition: "2nd Edition – 2024", edition_ar: "النسخة الثانية - 2024" },
     title: "International E-Commerce Expo 2024",
     title_ar: "المعرض الدولي للتجارة 2024",
     overview:
@@ -188,7 +184,6 @@ export const PROJECTS_DATA: ProjectData[] = [
   {
     id: "15",
     slug: "iec-expo-2022",
-    profile: { title: "International E-Commerce Expo", title_ar: "المعرض الدولي للتجارة", edition: "1st Edition – 2022", edition_ar: "النسخة الأولى - 2022" },
     title: "International E-Commerce Expo 2022",
     title_ar: "المعرض الدولي للتجارة 2022",
     overview:
